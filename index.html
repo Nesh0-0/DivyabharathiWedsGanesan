@@ -1,0 +1,2993 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Divyabharathi &amp; Ganesan — 25th February 2027 | #DIVYABHARATHIWEDSGANESAN</title>
+  <link rel="icon" type="image/png" sizes="128x128" href="couple-monogram-favicon.png" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            parchment: '#F6EFE2',
+            ivory: '#FAF6EE',
+            sand: '#EFE5D2',
+            hairline: '#D8C7A8',
+            maroon: '#6E1D1B',
+            crimson: '#8C2323',
+            terracotta: '#A8382B',
+            marigold: '#E5A93C',
+            gold: '#D4942A',
+            espresso: '#241914',
+            tile: '#4A2518',
+            footerdark: '#1C1512'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Mobile & Tablet First Editorial Styles */
+    html, body {
+      background-color: #EDE3D0;
+      color: #241914;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Interactive elements touch optimization */
+    button, a, input, select, textarea, label {
+      touch-action: manipulation;
+    }
+
+    /* Safe-area inset utilities for notched mobile & tablet viewports */
+    .safe-top-left {
+      top: max(1rem, env(safe-area-inset-top));
+      left: max(1rem, env(safe-area-inset-left));
+    }
+
+    .safe-pb {
+      padding-bottom: max(3rem, calc(2rem + env(safe-area-inset-bottom)));
+    }
+
+    /* Scrollable invitation card with a soft lotus parchment backdrop */
+    .parchment-bg {
+      background-color: #F6EFE2;
+      background-image:
+        linear-gradient(rgba(246, 239, 226, 0.72), rgba(246, 239, 226, 0.72)),
+        url("lotus-wedding-background.png");
+      background-position: center top, center center;
+      background-size: 100% 100%, auto 100vh;
+      background-repeat: no-repeat, no-repeat;
+      background-attachment: scroll, fixed;
+    }
+
+    html.reveal-enabled .scroll-reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 650ms ease, transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+
+    html.reveal-enabled .scroll-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html.reveal-enabled .scroll-reveal,
+      html.reveal-enabled .scroll-reveal.is-visible {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    .event-tap-card {
+      transition: transform 120ms ease-out;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .event-tap-card:active {
+      transform: scale(0.985);
+    }
+
+    .memory-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transform: translate3d(22px, 0, 0);
+      pointer-events: none;
+      transition: opacity 720ms cubic-bezier(0.22, 1, 0.36, 1), transform 720ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .memory-slide.is-active {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+      pointer-events: auto;
+    }
+
+    .memory-slide.is-exiting {
+      opacity: 0;
+      transform: translate3d(-22px, 0, 0);
+    }
+
+    .audio-mute-feedback { animation: audioMuteNudge 520ms ease-in-out; }
+    #audioMutedSlash { opacity: 0; transition: opacity 180ms ease; }
+    .audio-is-muted #audioMutedSlash { opacity: 1; }
+
+    @keyframes audioMuteNudge {
+      0%, 100% { transform: translateX(0) rotate(0); }
+      22% { transform: translateX(-3px) rotate(-8deg); }
+      48% { transform: translateX(3px) rotate(8deg); }
+      72% { transform: translateX(-2px) rotate(-4deg); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .audio-mute-feedback { animation: none; }
+      #audioMutedSlash { transition: none; }
+    }
+
+    .event-experience-modal {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 320ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 320ms;
+    }
+
+    .event-experience-modal.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transition: opacity 320ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s;
+    }
+
+    .experience-panel, .experience-poster-view {
+      opacity: 0;
+      transform: translate3d(0, 18px, 0) scale(0.985);
+      transition: opacity 320ms cubic-bezier(0.22, 1, 0.36, 1), transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .experience-panel.is-active, .experience-poster-view.is-active {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    .mixer-platter { touch-action: none; user-select: none; cursor: grab; }
+    .mixer-platter:active { cursor: grabbing; }
+    .mixer-turntable-disc { transform-box: fill-box; transform-origin: center; }
+    .mixer-radiance { opacity: 0; transform-box: fill-box; transform-origin: center; }
+    #mixerInteraction.is-complete .mixer-radiance { animation: mixerRadiance 760ms ease-out both; }
+    .nadaswaram-button.is-tapped svg { animation: instrumentTap 180ms ease-out; }
+    .wine-glasses.is-cheers .toast-glass:first-of-type { transform: rotate(13deg) translate(8px, -5px); }
+    .wine-glasses.is-cheers .toast-glass:last-of-type { transform: rotate(-13deg) translate(-8px, -5px); }
+    .toast-glass { transform-origin: 50% 80%; transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1); }
+    .toast-spark { opacity: 0; transform: scale(.5); transform-origin: center; transition: opacity 180ms ease, transform 220ms ease; }
+    .wine-glasses.is-cheers .toast-spark { opacity: 1; transform: scale(1); }
+
+    .reveal-celebration-layer {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 15;
+    }
+
+    .reveal-celebration-particle {
+      position: absolute;
+      left: var(--origin-x);
+      top: var(--origin-y);
+      width: 8px;
+      height: 8px;
+      color: var(--particle-color);
+      background: var(--particle-color);
+      opacity: 0;
+      animation: revealConfetti 1050ms cubic-bezier(.12,.66,.25,1) var(--particle-delay) both;
+      will-change: transform, opacity;
+    }
+
+    .reveal-celebration-particle.is-petal { border-radius: 85% 12% 85% 12%; width: 9px; height: 13px; }
+    .reveal-celebration-particle.is-strip { width: 5px; height: 12px; border-radius: 2px; }
+    .reveal-celebration-particle.is-spark { width: auto; height: auto; background: transparent; font-size: 20px; line-height: 1; }
+
+    @keyframes revealConfetti {
+      0% { opacity: 0; transform: translate(-50%, -50%) scale(.25) rotate(0deg); }
+      12% { opacity: 1; }
+      100% { opacity: 0; transform: translate(calc(-50% + var(--particle-x)), calc(-50% + var(--particle-y))) scale(.8) rotate(var(--particle-rotation)); }
+    }
+
+    @keyframes instrumentTap {
+      50% { transform: scale(0.92) rotate(-5deg); }
+    }
+
+    @keyframes mixerRadiance {
+      0% { opacity: 0; transform: scale(.65) rotate(-8deg); }
+      42% { opacity: 1; transform: scale(1.08) rotate(4deg); }
+      100% { opacity: 0; transform: scale(1.3) rotate(12deg); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .event-experience-modal, .experience-panel, .experience-poster-view,
+      .nadaswaram-button.is-tapped svg, .toast-glass, .toast-spark,
+      .reveal-celebration-particle, .mixer-radiance {
+        transition: none !important;
+        animation: none !important;
+      }
+      .memory-slide { transition: none !important; transform: none !important; }
+    }
+
+    .event-shared-poster {
+      position: fixed;
+      z-index: 51;
+      object-fit: cover;
+      border-radius: 1rem;
+      box-shadow: 0 24px 70px rgba(36, 25, 20, 0.24);
+      transform-origin: top left;
+      pointer-events: none;
+      transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1), filter 360ms ease, opacity 360ms ease;
+    }
+
+    .event-shared-poster.is-expanded {
+      transform: translate3d(var(--expand-x), var(--expand-y), 0) scale(var(--expand-scale));
+      filter: blur(7px);
+      opacity: 0.18;
+    }
+
+    .event-action-modal {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 360ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 360ms;
+    }
+
+    .event-action-modal.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transition: opacity 360ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s;
+    }
+
+    .event-modal-sheet {
+      opacity: 0;
+      transform: translate3d(0, 28px, 0) scale(0.99);
+      transition: opacity 360ms cubic-bezier(0.22, 1, 0.36, 1), transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .event-action-modal.is-open .event-modal-sheet {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    .event-action-modal.event-reception1 .event-modal-sheet {
+      transform: translate3d(0, 36px, 0) scale(0.99);
+    }
+
+    .event-action-modal.is-open.event-reception1 .event-modal-sheet {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    .event-action-modal.event-wedding .event-modal-sheet {
+      transform: translate3d(0, 10px, 0) scale(0.94);
+    }
+
+    .event-action-modal.is-open.event-wedding .event-modal-sheet {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    .event-action-modal.event-reception2 .event-modal-sheet {
+      transform: translate3d(28px, 0, 0) scale(0.99);
+    }
+
+    .event-action-modal.is-open.event-reception2 .event-modal-sheet {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    .event-modal-stagger {
+      opacity: 0;
+      transform: translate3d(0, 9px, 0);
+      transition: opacity 280ms ease, transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+      transition-delay: var(--stagger-delay, 0ms);
+    }
+
+    .event-action-modal.is-open .event-modal-stagger {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    .wedding-modal-petals {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      visibility: hidden;
+      opacity: 0;
+      transition: opacity 320ms ease, visibility 0s linear 320ms;
+    }
+
+    .event-action-modal.is-open.event-wedding .wedding-modal-petals {
+      visibility: visible;
+      opacity: 1;
+      transition: opacity 320ms ease;
+    }
+
+    .wedding-modal-petals span {
+      position: absolute;
+      top: -18px;
+      width: 8px;
+      height: 13px;
+      border-radius: 90% 10% 90% 10%;
+      background: rgba(190, 145, 79, 0.45);
+      animation: weddingPetalFloat 5.8s ease-in-out infinite;
+    }
+
+    .wedding-modal-petals span:nth-child(1) { left: 18%; animation-delay: -1.4s; }
+    .wedding-modal-petals span:nth-child(2) { left: 36%; animation-delay: -3.2s; }
+    .wedding-modal-petals span:nth-child(3) { left: 64%; animation-delay: -0.8s; }
+    .wedding-modal-petals span:nth-child(4) { left: 82%; animation-delay: -2.6s; }
+
+    @keyframes weddingPetalFloat {
+      0% { transform: translate3d(0, -12px, 0) rotate(0deg); opacity: 0; }
+      18% { opacity: 0.8; }
+      82% { opacity: 0.65; }
+      100% { transform: translate3d(16px, 100vh, 0) rotate(210deg); opacity: 0; }
+    }
+
+    @media (min-width: 640px) {
+      .event-action-modal.event-reception2 .event-modal-sheet {
+        transform: translate3d(0, 30px, 0) scale(0.99);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .event-tap-card,
+      .event-shared-poster,
+      .event-action-modal,
+      .event-modal-sheet,
+      .event-modal-stagger,
+      .wedding-modal-petals,
+      .wedding-modal-petals span {
+        transition: none !important;
+        animation: none !important;
+        transform: none !important;
+        opacity: 1;
+      }
+
+      .event-action-modal { visibility: visible; }
+      .event-action-modal.hidden { visibility: hidden; }
+      .wedding-modal-petals { visibility: hidden; }
+    }
+
+    /* Rich Botanical Floral Damask Pattern for Envelope Overlay */
+    .envelope-damask {
+      background-color: #8C2323;
+      background-image:
+        radial-gradient(circle at 50% 50%, rgba(168, 56, 43, 0.28) 0%, rgba(92, 18, 18, 0.94) 100%),
+        url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23E5A93C' stroke-opacity='0.18' stroke-width='1.1'%3E%3Cpath d='M48 12 C54 25, 68 25, 55 37 C68 49, 54 49, 48 62 C42 49, 28 49, 41 37 C28 25, 42 25, 48 12 Z'/%3E%3Cpath d='M48 22 C51 29, 59 29, 52 37 C59 45, 51 45, 48 52 C45 45, 37 45, 44 37 C37 29, 45 29, 48 22 Z'/%3E%3Ccircle cx='48' cy='37' r='3.5' fill='%23E5A93C' fill-opacity='0.22'/%3E%3Cpath d='M12 72 Q24 62 36 72 Q24 82 12 72 Z'/%3E%3Cpath d='M60 72 Q72 62 84 72 Q72 82 60 72 Z'/%3E%3Ccircle cx='0' cy='0' r='14'/%3E%3Ccircle cx='96' cy='0' r='14'/%3E%3Ccircle cx='0' cy='96' r='14'/%3E%3Ccircle cx='96' cy='96' r='14'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* The supplied art is split into the stationary envelope and hinged flap. */
+    .envelope-opening-scene {
+      perspective: 1500px;
+      transform-style: preserve-3d;
+    }
+
+    #envelopeArtwork {
+      clip-path: polygon(0 0, 13% 12%, 50% 61%, 87% 12%, 100% 0, 100% 100%, 0 100%);
+    }
+
+    #envelopeFlap {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+      clip-path: polygon(13% 12%, 87% 12%, 50% 61%);
+      transform-origin: 50% 12%;
+      transform-style: preserve-3d;
+      backface-visibility: hidden;
+      filter: drop-shadow(0 9px 6px rgba(10, 2, 6, 0.36));
+      transition: transform 2.6s cubic-bezier(0.22, 0.72, 0.18, 1), opacity 1.1s ease 1s;
+    }
+
+    .envelope-opened #envelopeFlap {
+      transform: rotateX(-168deg);
+      opacity: 0.08;
+    }
+
+    .envelope-opening-slip {
+      z-index: 1;
+      opacity: 0;
+      transform: translateY(24px) scale(0.84);
+      transition: transform 1.5s cubic-bezier(0.22, 1, 0.36, 1) 0.45s, opacity 1.2s ease 0.4s;
+    }
+
+    .envelope-opened .envelope-opening-slip {
+      z-index: 4;
+      opacity: 1;
+      transform: translateY(-18px) scale(1.02);
+    }
+
+    .envelope-overlay {
+      transition: opacity 0.7s ease 2.55s, visibility 0.7s ease 2.55s, transform 0.95s cubic-bezier(0.22, 1, 0.36, 1) 2.2s;
+    }
+
+    .envelope-opening-backdrop {
+      background: radial-gradient(ellipse at 50% 43%, #3b0d1c 0%, #200711 58%, #100309 100%);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+    }
+
+    .envelope-opened.envelope-overlay {
+      opacity: 0;
+      visibility: hidden;
+      transform: scale(1.025);
+      pointer-events: none;
+    }
+
+    /* Wax Seal Styling, Pulse & Slide Feedback */
+    @keyframes sealBreath {
+      0%, 100% {
+        box-shadow:
+          0 10px 25px rgba(28, 12, 10, 0.55),
+          0 0 0 0 rgba(229, 169, 60, 0.32),
+          inset 0 2px 5px rgba(255, 214, 186, 0.45),
+          inset 0 -4px 8px rgba(58, 12, 9, 0.65);
+      }
+      50% {
+        box-shadow:
+          0 14px 30px rgba(28, 12, 10, 0.62),
+          0 0 0 10px rgba(229, 169, 60, 0),
+          inset 0 2px 5px rgba(255, 214, 186, 0.5),
+          inset 0 -4px 8px rgba(58, 12, 9, 0.65);
+      }
+    }
+
+    .wax-seal {
+      background: radial-gradient(circle at 32% 30%, #C7493A 0%, #A8382B 55%, #751E16 100%);
+      animation: sealBreath 2.8s ease-in-out infinite;
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+      user-select: none;
+      touch-action: none;
+    }
+
+    .wax-seal:hover {
+      transform: scale(1.06);
+    }
+
+    .wax-seal:active {
+      transform: scale(0.95);
+    }
+
+    @keyframes sealCrackOpen {
+      0% { transform: scale(1) rotate(0deg); opacity: 1; }
+      45% { transform: scale(1.16) rotate(-8deg); opacity: 0.92; }
+      100% { transform: scale(0.55) rotate(12deg); opacity: 0; }
+    }
+
+    .envelope-open-button {
+      position: absolute;
+      left: 50%;
+      top: 59%;
+      width: 13%;
+      aspect-ratio: 1;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      z-index: 5;
+      background: transparent;
+      border: 0;
+      padding: 0;
+      appearance: none;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    /* Tabular numbers for countdown */
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .float-slow {
+      animation: floatSlow 3.5s ease-in-out infinite;
+    }
+
+    @keyframes sparklePop {
+      0% { transform: translate(-50%, -50%) scale(0.4); opacity: 1; }
+      100% { transform: translate(var(--tx, 0px), var(--ty, -24px)) scale(0); opacity: 0; }
+    }
+    .scratch-sparkle {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      border-radius: 9999px;
+      background: #F6E6BB;
+      box-shadow: 0 0 5px rgba(203, 164, 91, 0.55);
+      pointer-events: none;
+      z-index: 30;
+      animation: sparklePop 420ms ease-out forwards;
+    }
+
+    .scratch-corner {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border-color: rgba(163, 130, 75, 0.45);
+      pointer-events: none;
+    }
+    .scratch-corner--tl { top: 12px; left: 12px; border-top: 1px solid; border-left: 1px solid; }
+    .scratch-corner--tr { top: 12px; right: 12px; border-top: 1px solid; border-right: 1px solid; }
+    .scratch-corner--bl { bottom: 12px; left: 12px; border-bottom: 1px solid; border-left: 1px solid; }
+    .scratch-corner--br { bottom: 12px; right: 12px; border-bottom: 1px solid; border-right: 1px solid; }
+
+    .scratch-canvas {
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      cursor: crosshair;
+      border-radius: inherit;
+    }
+
+    .scratch-invitation-card {
+      isolation: isolate;
+      background-color: #3a0717;
+      background-image:
+        radial-gradient(ellipse at 50% 10%, rgba(128, 22, 48, 0.48), transparent 58%),
+        repeating-linear-gradient(0deg, rgba(255, 222, 158, 0.025) 0 1px, transparent 1px 4px),
+        linear-gradient(145deg, #2b0613, #570b22 48%, #340716);
+      box-shadow: 0 18px 38px rgba(50, 12, 22, 0.22), inset 0 1px 0 rgba(255, 229, 166, 0.18);
+    }
+
+    .scratch-invitation-card::before {
+      content: "";
+      position: absolute;
+      inset: 9px;
+      border: 1px solid rgba(224, 173, 74, 0.82);
+      border-radius: 4px;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .scratch-invitation-card::after {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border: 1px solid rgba(224, 173, 74, 0.4);
+      border-radius: 2px;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .scratch-ornament {
+      position: absolute;
+      z-index: 2;
+      color: #dcae55;
+      line-height: 1;
+      text-shadow: 0 1px 5px rgba(221, 165, 66, 0.32);
+      pointer-events: none;
+    }
+
+    .scratch-ribbon {
+      position: absolute;
+      z-index: 2;
+      top: 56%;
+      left: -2%;
+      right: -2%;
+      height: 30px;
+      transform: translateY(-50%);
+      background: linear-gradient(180deg, #861a36, #580b22 48%, #76132f);
+      border-top: 1px solid rgba(226, 173, 113, 0.52);
+      border-bottom: 1px solid rgba(20, 3, 10, 0.65);
+      box-shadow: 0 5px 12px rgba(15, 2, 8, 0.24);
+      pointer-events: none;
+    }
+
+    .scratch-ribbon-bow {
+      position: absolute;
+      left: 2%;
+      top: 56%;
+      width: 56px;
+      height: 56px;
+      transform: translateY(-50%);
+      z-index: 4;
+      filter: drop-shadow(0 3px 4px rgba(12, 1, 5, 0.35));
+      pointer-events: none;
+    }
+
+    .scratch-gold-panel {
+      position: relative;
+      z-index: 3;
+      border: 2px solid #d69a34;
+      border-radius: 20px;
+      box-shadow: 0 7px 20px rgba(20, 3, 10, 0.35), 0 0 0 1px rgba(255, 225, 151, 0.72), inset 0 1px 0 rgba(255, 242, 202, 0.65);
+    }
+
+    .scratch-script-title {
+      font-family: 'Great Vibes', 'Cormorant Garamond', cursive;
+      font-weight: 500;
+    }
+
+    /* Full-Viewport Falling South Indian Flowers & Petals */
+    @keyframes flowerDriftFall {
+      0% {
+        transform: translate3d(var(--start-x, 0px), -40px, 0) rotate(0deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: var(--max-opacity, 0.88);
+      }
+      50% {
+        transform: translate3d(calc(var(--start-x, 0px) + var(--sway-x, 28px)), 50vh, 0) rotate(180deg);
+      }
+      88% {
+        opacity: var(--max-opacity, 0.85);
+      }
+      100% {
+        transform: translate3d(calc(var(--start-x, 0px) - var(--sway-x, 28px)), 108vh, 0) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes flowerBurstFall {
+      0% {
+        transform: translate3d(0, -30px, 0) scale(0.75) rotate(0deg);
+        opacity: 0;
+      }
+      12% {
+        opacity: 0.95;
+      }
+      100% {
+        transform: translate3d(var(--burst-x, 40px), 108vh, 0) scale(1.05) rotate(420deg);
+        opacity: 0;
+      }
+    }
+
+    .falling-flower-item {
+      position: fixed;
+      top: -40px;
+      pointer-events: none;
+      filter: drop-shadow(0 1px 2px rgba(36, 25, 20, 0.12));
+    }
+
+    /* Soft gold-red foil reveal highlight */
+    @keyframes revealCardGlow {
+      0% {
+        box-shadow: 0 10px 30px rgba(55, 37, 18, 0.1), 0 0 0 0 rgba(202, 166, 99, 0.25);
+      }
+      50% {
+        box-shadow: 0 14px 34px rgba(55, 37, 18, 0.14), 0 0 0 5px rgba(202, 166, 99, 0.12);
+      }
+      100% {
+        box-shadow: 0 10px 30px rgba(55, 37, 18, 0.1), 0 0 0 0 rgba(202, 166, 99, 0);
+      }
+    }
+
+    .reveal-card-celebrate {
+      animation: revealCardGlow 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-maroon selection:text-ivory">
+
+  <!-- =========================================================
+       GLOBAL CELEBRATION CONFETTI & CANNON BURST CANVAS (POINTER-EVENTS-NONE)
+       ========================================================= -->
+  <canvas
+    id="celebrationBurstCanvas"
+    class="fixed inset-0 w-full h-full pointer-events-none z-[48]"
+    aria-hidden="true"
+  ></canvas>
+
+  <!-- =========================================================
+       GLOBAL FULL-VIEWPORT FALLING FLOWERS & PETALS LAYER
+       (Marigolds, Crimson Rose Petals & White Jasmine Blossoms)
+       ========================================================= -->
+  <div
+    id="globalFlowerShower"
+    class="fixed inset-0 overflow-hidden pointer-events-none z-[45]"
+    aria-hidden="true"
+  ></div>
+
+  <!-- =========================================================
+       FLOATING TOP-LEFT MUSIC / BELL TOGGLE BUTTON (48x48px min)
+       ========================================================= -->
+  <button
+    id="audioToggleBtn"
+    type="button"
+    aria-label="Play wedding music"
+    title="Toggle wedding background music"
+    class="fixed safe-top-left z-30 min-w-[48px] min-h-[48px] flex items-center justify-center gap-2 rounded-full bg-ivory/95 backdrop-blur-md border border-hairline px-3.5 py-2.5 shadow-md active:scale-95 transition-all duration-200 text-espresso hover:border-maroon"
+  >
+    <span id="bellIconWrap" class="audio-is-muted relative inline-flex items-center justify-center text-maroon">
+      <!-- Bell SVG -->
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+        <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+      </svg>
+      <svg id="audioMutedSlash" class="pointer-events-none absolute inset-0 h-5 w-5 text-terracotta" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M4 4 20 20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+      </svg>
+    </span>
+    <span id="audioStatusLabel" class="text-[11px] font-semibold tracking-wider uppercase text-espresso/85">
+      Sound Off
+    </span>
+  </button>
+
+  <!-- =========================================================
+       1. INTERACTIVE WAX-SEAL ENVELOPE INTRO OVERLAY
+          (Supports Tap/Click AND Horizontal/Vertical Slide Gesture)
+       ========================================================= -->
+  <div
+    id="envelopeOverlay"
+    class="envelope-overlay envelope-opening-backdrop fixed inset-0 z-40 flex items-center justify-center p-3 sm:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Wedding Invitation Envelope"
+  >
+    <!-- Container for falling rose & marigold petals -->
+    <div id="petalContainer" class="fixed inset-0 overflow-hidden pointer-events-none z-10"></div>
+
+    <!-- Envelope art is the first screen; the seal remains a keyboard-accessible target. -->
+    <div id="envelopeCard" class="relative z-20 w-full max-w-[900px] mx-auto cursor-pointer select-none">
+      <div class="text-center mb-1.5 sm:mb-2 pointer-events-none">
+        <span class="inline-flex items-center gap-2 text-[#F2D18A] text-[10px] sm:text-xs uppercase tracking-[0.25em] drop-shadow-md">
+          <span class="text-[#D9A84A]">✦</span><span>Blessed by the Divine</span><span class="text-[#D9A84A]">✦</span>
+        </span>
+      </div>
+
+      <div class="envelope-opening-scene relative mx-auto w-full max-w-[860px]">
+        <div class="envelope-opening-slip absolute inset-x-[20%] top-[18%] bottom-[12%] rounded-lg border border-[#E4B85B]/75 bg-[#FBF3E3] shadow-2xl flex flex-col items-center justify-center text-center px-3 pointer-events-none">
+          <span class="font-serif uppercase tracking-[0.26em] text-[9px] sm:text-xs text-[#7A1B2A]">Wedding Invitation</span>
+          <span class="mt-1 font-serif text-sm sm:text-xl font-semibold text-[#33131A]">Divyabharathi &amp; Ganesan</span>
+          <span class="mt-2 text-[#C39338] text-lg leading-none" aria-hidden="true">✦</span>
+        </div>
+        <img
+          id="envelopeArtwork"
+          src="opening-envelope.png"
+          width="1672"
+          height="941"
+          fetchpriority="high"
+          decoding="async"
+          alt="An ornate burgundy wedding envelope with gold floral borders and the couple’s wax seal"
+          class="relative z-[2] block h-auto w-full drop-shadow-[0_18px_35px_rgba(10,2,6,0.55)]"
+        />
+        <img
+          id="envelopeFlap"
+          src="opening-envelope.png"
+          width="1672"
+          height="941"
+          decoding="async"
+          alt=""
+          aria-hidden="true"
+        />
+        <button
+          id="openEnvelopeBtn"
+          type="button"
+          aria-label="Open the wedding invitation from its wax seal"
+          title="Tap the wax seal to open"
+          class="envelope-open-button focus:outline-none focus-visible:ring-4 focus-visible:ring-[#F1CB70]/90"
+        ></button>
+      </div>
+
+      <p class="mt-0 text-center text-[10px] sm:text-xs tracking-wide text-[#F4E6CF]/90 pointer-events-none drop-shadow">Tap or slide the seal to open</p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       CENTERED TABLET-PROPORTIONED INVITATION SHELL
+       Full-bleed on phones (<640px), centered ~620px tablet card on larger screens
+       ========================================================= -->
+  <div class="min-h-screen w-full sm:py-6 sm:px-4 flex flex-col items-center">
+    <div class="w-full max-w-[620px] parchment-bg sm:rounded-[28px] sm:border sm:border-hairline sm:shadow-[0_20px_60px_rgba(36,25,20,0.14)] overflow-hidden flex flex-col">
+
+      <!-- MAIN INVITATION CONTENT -->
+      <main id="mainInvitation" class="w-full px-5 sm:px-9 pb-14 pt-3">
+
+        <!-- =======================================================
+             2. COUPLE HEADER & MARIGOLD GARLAND HERO
+             ======================================================= -->
+        <header class="relative text-center pt-1 pb-7 sm:pb-8">
+          <!-- Hanging Marigold Garlands (Custom Decorative SVG) -->
+          <div class="w-full overflow-hidden pointer-events-none select-none -mt-1 mb-2">
+            <svg class="w-full h-24 sm:h-28 garland-sway" viewBox="0 0 640 120" preserveAspectRatio="xMidYMin slice">
+              <!-- Hanging Strings -->
+              <g stroke="#B87A1E" stroke-width="1.5" fill="none">
+                <path d="M 35,0 L 35,78" />
+                <path d="M 95,0 L 95,100" />
+                <path d="M 155,0 L 155,68" />
+                <path d="M 485,0 L 485,68" />
+                <path d="M 545,0 L 545,100" />
+                <path d="M 605,0 L 605,78" />
+                <!-- Draped Toran Arch -->
+                <path d="M 0,10 Q 160,56 320,18 Q 480,56 640,10" stroke="#6E1D1B" stroke-width="2" />
+              </g>
+
+              <!-- Mango Leaves along Top Toran -->
+              <g fill="#4E6E3A">
+                <ellipse cx="75" cy="27" rx="5.5" ry="12" transform="rotate(-15 75 27)" />
+                <ellipse cx="125" cy="33" rx="5.5" ry="12" transform="rotate(-8 125 33)" />
+                <ellipse cx="210" cy="32" rx="5.5" ry="12" transform="rotate(8 210 32)" />
+                <ellipse cx="260" cy="25" rx="5.5" ry="12" transform="rotate(14 260 25)" />
+                <ellipse cx="380" cy="25" rx="5.5" ry="12" transform="rotate(-14 380 25)" />
+                <ellipse cx="430" cy="32" rx="5.5" ry="12" transform="rotate(-8 430 32)" />
+                <ellipse cx="515" cy="33" rx="5.5" ry="12" transform="rotate(8 515 33)" />
+                <ellipse cx="565" cy="27" rx="5.5" ry="12" transform="rotate(15 565 27)" />
+              </g>
+
+              <!-- Marigold Flowers on Vertical Strings -->
+              <g>
+                <circle cx="35" cy="20" r="8.5" fill="#E5A93C" />
+                <circle cx="35" cy="39" r="8.5" fill="#D97A24" />
+                <circle cx="35" cy="58" r="8.5" fill="#E5A93C" />
+                <path d="M 30,70 L 35,86 L 40,70 Z" fill="#8C2323" />
+              </g>
+              <g>
+                <circle cx="95" cy="24" r="9.5" fill="#D97A24" />
+                <circle cx="95" cy="44" r="9.5" fill="#E5A93C" />
+                <circle cx="95" cy="64" r="9.5" fill="#D97A24" />
+                <circle cx="95" cy="84" r="9.5" fill="#E5A93C" />
+                <path d="M 89,96 L 95,113 L 101,96 Z" fill="#8C2323" />
+              </g>
+              <g>
+                <circle cx="155" cy="30" r="8" fill="#E5A93C" />
+                <circle cx="155" cy="49" r="8" fill="#D97A24" />
+                <path d="M 150,60 L 155,75 L 160,60 Z" fill="#8C2323" />
+              </g>
+
+              <g>
+                <circle cx="485" cy="30" r="8" fill="#E5A93C" />
+                <circle cx="485" cy="49" r="8" fill="#D97A24" />
+                <path d="M 480,60 L 485,75 L 490,60 Z" fill="#8C2323" />
+              </g>
+              <g>
+                <circle cx="545" cy="24" r="9.5" fill="#D97A24" />
+                <circle cx="545" cy="44" r="9.5" fill="#E5A93C" />
+                <circle cx="545" cy="64" r="9.5" fill="#D97A24" />
+                <circle cx="545" cy="84" r="9.5" fill="#E5A93C" />
+                <path d="M 539,96 L 545,113 L 551,96 Z" fill="#8C2323" />
+              </g>
+              <g>
+                <circle cx="605" cy="20" r="8.5" fill="#E5A93C" />
+                <circle cx="605" cy="39" r="8.5" fill="#D97A24" />
+                <circle cx="605" cy="58" r="8.5" fill="#E5A93C" />
+                <path d="M 600,70 L 605,86 L 610,70 Z" fill="#8C2323" />
+              </g>
+            </svg>
+          </div>
+
+          <!-- Couple monogram image -->
+          <img
+            src="couple-monogram.png"
+            width="1254"
+            height="1254"
+            loading="eager"
+            decoding="async"
+            alt="Interlocking gold G and D wedding monogram"
+            class="mx-auto mb-4 w-64 sm:w-72 h-auto object-contain"
+          />
+
+          <!-- Couple Display Title -->
+          <p class="uppercase tracking-[0.24em] text-[11px] sm:text-xs font-semibold text-maroon mb-1.5">
+            Together With Their Families
+          </p>
+          <h1 class="font-serif text-[38px] sm:text-5xl font-semibold text-espresso leading-[1.12] tracking-tight">
+            R.Divyabharathi
+            <span class="block font-serif italic font-normal text-2xl sm:text-3xl text-terracotta my-0.5">
+              with
+            </span>
+            S.Ganesan
+          </h1>
+
+          <!-- Decorative Divider & Anchor (48px min touch target) -->
+          <div class="mt-4 flex items-center justify-center gap-3">
+            <span class="h-px w-10 sm:w-12 bg-hairline"></span>
+            <!-- <a
+              href="#eventsSchedule"
+              class="min-h-[48px] inline-flex items-center px-3 font-serif italic text-xl sm:text-2xl text-maroon hover:text-terracotta transition-colors"
+            >
+              Events Schedule
+            </a> -->
+            <span class="h-px w-10 sm:w-12 bg-hairline"></span>
+          </div>
+        </header>
+
+        <!-- =======================================================
+             3. SAVE THE DATE & LIVE COUNTDOWN (SCRATCH TO REVEAL BANNER)
+             ======================================================= -->
+        <section id="save-the-date" aria-labelledby="saveTheDateHeading" class="my-4">
+          <div id="scratch-card-container" class="scratch-invitation-card relative mx-auto max-w-[680px] rounded-md overflow-hidden px-5 py-6 sm:px-10 sm:py-8 text-center transition-all duration-500">
+            <span class="scratch-ornament left-5 top-4 text-2xl" aria-hidden="true">❀</span>
+            <span class="scratch-ornament right-5 top-4 text-2xl" aria-hidden="true">❀</span>
+            <span class="scratch-ornament left-5 bottom-4 text-2xl" aria-hidden="true">❀</span>
+            <span class="scratch-ornament right-5 bottom-4 text-2xl" aria-hidden="true">❀</span>
+
+            <div class="relative z-[2] flex flex-col items-center">
+              <img src="couple-monogram.png" alt="Ganesan and Divyabharathi monogram" class="h-12 w-12 sm:h-14 sm:w-14 object-contain drop-shadow-[0_1px_5px_rgba(233,182,74,0.45)]" />
+              <p class="scratch-script-title mt-1 text-4xl sm:text-5xl leading-none text-[#F0C96E]">Scratch to Reveal</p>
+              <div class="mt-2 flex w-full max-w-[380px] items-center justify-center gap-3 text-[#EAC267]">
+                <span class="h-px flex-1 bg-gradient-to-r from-transparent to-[#D39D42]"></span>
+                <span class="text-[10px] sm:text-xs font-medium uppercase tracking-[0.28em]">Our Wedding Date</span>
+                <span class="h-px flex-1 bg-gradient-to-l from-transparent to-[#D39D42]"></span>
+              </div>
+              <span class="mt-1 text-[#D9AA50] text-xl leading-none" aria-hidden="true">❧</span>
+            </div>
+
+            <div class="scratch-ribbon" aria-hidden="true"></div>
+            <svg class="scratch-ribbon-bow" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <path d="M29 29C18 14 7 12 6 20c-1 8 11 15 23 16M35 29c11-15 22-17 23-9 1 8-11 15-23 16M29 35C18 50 7 52 6 44c-1-8 11-15 23-16M35 35c11 15 22 17 23 9 1-8-11-15-23-16" fill="#76132F" stroke="#DDAA82" stroke-width="1.2"/>
+              <path d="M32 27c-5 4-5 8 0 11 5-3 5-7 0-11Z" fill="#A72A47" stroke="#F0C38C" stroke-width="1.2"/>
+            </svg>
+
+            <div id="scratch-surface" class="scratch-gold-panel mt-4 sm:mt-5 mx-auto w-[82%] sm:w-[72%] min-h-[225px] sm:min-h-[255px] overflow-hidden">
+              <div id="countdown-revealed-content" class="min-h-[225px] sm:min-h-[255px] rounded-[18px] bg-[#FBF7EF]/95 px-4 py-6 sm:px-7 sm:py-8 text-center relative flex flex-col justify-center">
+                <span class="scratch-corner scratch-corner--tl" aria-hidden="true"></span>
+                <span class="scratch-corner scratch-corner--tr" aria-hidden="true"></span>
+                <span class="scratch-corner scratch-corner--bl" aria-hidden="true"></span>
+                <span class="scratch-corner scratch-corner--br" aria-hidden="true"></span>
+
+                <p id="saveTheDateHeading" class="uppercase tracking-[0.26em] text-xs font-semibold text-maroon">SAVE THE DATE</p>
+                <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso mt-1">25th February 2027</h2>
+                <p class="text-xs sm:text-sm text-espresso/75 mt-1">Muhurtham &bull; Chennai, Tamil Nadu</p>
+
+                <div class="mt-4 grid grid-cols-4 gap-2 sm:gap-3 max-w-[360px] sm:max-w-[420px] mx-auto w-full" role="timer" aria-live="off">
+                  <div class="flex flex-col items-center"><div class="w-full aspect-square rounded-lg bg-tile text-ivory flex items-center justify-center shadow-md border border-gold/30"><span id="cd-days" class="font-serif text-xl sm:text-3xl font-semibold tabular-nums">000</span></div><span class="mt-1.5 text-[9px] sm:text-[10px] font-semibold uppercase tracking-widest text-espresso/85">Days</span></div>
+                  <div class="flex flex-col items-center"><div class="w-full aspect-square rounded-lg bg-tile text-ivory flex items-center justify-center shadow-md border border-gold/30"><span id="cd-hours" class="font-serif text-xl sm:text-3xl font-semibold tabular-nums">00</span></div><span class="mt-1.5 text-[9px] sm:text-[10px] font-semibold uppercase tracking-widest text-espresso/85">Hours</span></div>
+                  <div class="flex flex-col items-center"><div class="w-full aspect-square rounded-lg bg-tile text-ivory flex items-center justify-center shadow-md border border-gold/30"><span id="cd-mins" class="font-serif text-xl sm:text-3xl font-semibold tabular-nums">00</span></div><span class="mt-1.5 text-[9px] sm:text-[10px] font-semibold uppercase tracking-widest text-espresso/85">Minutes</span></div>
+                  <div class="flex flex-col items-center"><div class="w-full aspect-square rounded-lg bg-tile text-ivory flex items-center justify-center shadow-md border border-gold/30"><span id="cd-secs" class="font-serif text-xl sm:text-3xl font-semibold tabular-nums">00</span></div><span class="mt-1.5 text-[9px] sm:text-[10px] font-semibold uppercase tracking-widest text-espresso/85">Seconds</span></div>
+                </div>
+              </div>
+              <div id="scratch-sparkles" class="absolute inset-0 pointer-events-none z-30 overflow-hidden"></div>
+              <canvas id="scratch-canvas" class="scratch-canvas absolute inset-0 w-full h-full z-20 transition-opacity duration-700" aria-label="Scratch off the gold panel to reveal the wedding date and countdown"></canvas>
+            </div>
+
+            <div class="relative z-[2] mt-4 flex items-center justify-center gap-3 text-[#DDAA50]" aria-hidden="true">
+              <span class="h-px w-12 bg-gradient-to-r from-transparent to-[#D39D42]"></span><span class="text-xl">❀</span><span class="h-px w-12 bg-gradient-to-l from-transparent to-[#D39D42]"></span>
+            </div>
+          </div>
+
+          <!-- Accessible Controls / Status Bar Beneath Scratch Card -->
+          <div class="mt-3 flex items-center justify-between gap-2 px-1">
+              <p id="scratch-status-text" class="text-[11px] sm:text-xs font-medium text-[#6B5344] flex items-center gap-1.5">
+              <span class="inline-block w-2 h-2 rounded-full bg-[#B89A62]"></span>
+              <span>Scratch the gold panel to reveal the date</span>
+            </p>
+            <button
+              id="scratch-fallback-btn"
+              type="button"
+              class="min-h-[44px] px-3.5 py-2 rounded-full text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6E1D1B] bg-[#EFE5D2] hover:bg-[#E6D6BA] active:scale-95 border border-[#D8C7A8] transition"
+            >
+              Tap to Reveal
+            </button>
+          </div>
+        </section>
+
+        <!-- =======================================================
+             4. EVENTS SCHEDULE STACK (3 Full-Width Vertical Cards, Interactive on Tap)
+             ======================================================= -->
+        <section id="eventsSchedule" aria-labelledby="eventsHeading" class="my-10">
+          <div class="text-center mb-6">
+            <span class="uppercase tracking-[0.22em] text-xs font-semibold text-terracotta">
+              Auspicious Celebrations
+            </span>
+            <h2 id="eventsHeading" class="font-serif text-3xl sm:text-4xl font-semibold text-espresso mt-1">
+              Events Schedule
+            </h2>
+            <p class="font-serif italic text-sm text-espresso/60 mt-1">
+              Tap a card for more details
+            </p>
+          </div>
+
+          <div class="relative ml-2 border-l border-gold/55 pl-5 sm:ml-3 sm:pl-7 flex flex-col gap-8">
+            <!-- CARD 1: Reception (Chennai - 24 Feb 2027) -->
+            <article
+              data-event-id="chennai-reception"
+              role="button"
+              tabindex="0"
+              aria-label="Reception at Shanthi Shesha Mahal on Wednesday, 24 February 2027, from 6:00 PM. Tap for event details and actions."
+              class="event-tap-card group relative grid grid-cols-[minmax(0,1fr)_108px] sm:grid-cols-[minmax(0,1fr)_142px] items-center gap-3 sm:gap-5 py-1 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-maroon active:scale-[0.985] transition-transform"
+            >
+              <span class="absolute -left-[27px] sm:-left-[35px] top-5 w-3 h-3 rounded-full border-[3px] border-ivory bg-gold shadow-sm"></span>
+              <div class="min-w-0 py-2">
+                <p class="uppercase tracking-[0.16em] text-[10px] sm:text-xs font-semibold text-terracotta">WEDNESDAY · 24 FEBRUARY 2027</p>
+                <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-espresso mt-1">Reception</h3>
+                <p class="text-sm sm:text-base text-espresso/75 mt-1">6:00 PM onwards</p>
+                <p class="text-xs sm:text-sm text-espresso/65 mt-1">Shanthi Shesha Mahal · Chennai</p>
+              </div>
+              <img src="reception-01-sage-green.png" width="969" height="1623" loading="lazy" decoding="async" alt="Sage green and terracotta wedding reception invitation for 24 February 2027 at Shanthi Shesha Mahal" class="event-poster-thumb block w-full h-auto rounded-lg shadow-sm group-hover:shadow-md transition-shadow" />
+            </article>
+
+            <!-- CARD 2: Wedding Ceremony (Chennai - 25 Feb 2027) -->
+            <article
+              data-event-id="chennai-wedding"
+              role="button"
+              tabindex="0"
+              aria-label="Wedding Ceremony at Shanthi Shesha Mahal on Thursday, 25 February 2027, from 7:30 to 9:00 AM. Tap for event details and actions."
+              class="event-tap-card group relative grid grid-cols-[minmax(0,1fr)_108px] sm:grid-cols-[minmax(0,1fr)_142px] items-center gap-3 sm:gap-5 py-1 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-maroon active:scale-[0.985] transition-transform"
+            >
+              <span class="absolute -left-[27px] sm:-left-[35px] top-5 w-3 h-3 rounded-full border-[3px] border-ivory bg-gold shadow-sm"></span>
+              <div class="min-w-0 py-2">
+                <p class="uppercase tracking-[0.16em] text-[10px] sm:text-xs font-semibold text-terracotta">THURSDAY · 25 FEBRUARY 2027</p>
+                <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-espresso mt-1">Wedding</h3>
+                <p class="text-sm sm:text-base text-espresso/75 mt-1">Muhurtham · 7:30–9:00 AM</p>
+                <p class="text-xs sm:text-sm text-espresso/65 mt-1">Shanthi Shesha Mahal · Chennai</p>
+              </div>
+              <img src="wedding-muhurtham-card.jpeg" width="1024" height="1536" loading="lazy" decoding="async" alt="Divyabharathi and Ganesan wedding card with the Muhurtham time and Chennai venue" class="event-poster-thumb block w-full h-auto rounded-lg shadow-sm group-hover:shadow-md transition-shadow" />
+            </article>
+
+            <!-- CARD 3: Reception (Hyderabad - 3 Mar 2027) -->
+            <article
+              data-event-id="hyderabad-reception"
+              role="button"
+              tabindex="0"
+              aria-label="Reception at Amaravathi Banquets and Restaurant, Habsiguda on Wednesday, 3 March 2027, from 6:30 PM. Tap for event details and actions."
+              class="event-tap-card group relative grid grid-cols-[minmax(0,1fr)_108px] sm:grid-cols-[minmax(0,1fr)_142px] items-center gap-3 sm:gap-5 py-1 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-maroon active:scale-[0.985] transition-transform"
+            >
+              <span class="absolute -left-[27px] sm:-left-[35px] top-5 w-3 h-3 rounded-full border-[3px] border-ivory bg-gold shadow-sm"></span>
+              <div class="min-w-0 py-2">
+                <p class="uppercase tracking-[0.16em] text-[10px] sm:text-xs font-semibold text-terracotta">WEDNESDAY · 3 MARCH 2027</p>
+                <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-espresso mt-1">Reception</h3>
+                <p class="text-sm sm:text-base text-espresso/75 mt-1">6:30 PM onwards</p>
+                <p class="text-xs sm:text-sm text-espresso/65 mt-1">Amaravathi Banquets · Habsiguda</p>
+              </div>
+              <img src="reception-02-golden.png" width="941" height="1672" loading="lazy" decoding="async" alt="Luxurious golden reception invitation for 3 March 2027 at Amaravathi Banquets and Restaurant, Habsiguda" class="event-poster-thumb block w-full h-auto rounded-lg shadow-sm group-hover:shadow-md transition-shadow" />
+            </article>
+          </div>
+        </section>
+
+        <!-- =======================================================
+             5. PHOTO CAROUSEL ("MORE MEMORIES")
+                One aligned portrait at a time with automatic fade transitions
+             ======================================================= -->
+        <section aria-labelledby="memoriesHeading" class="my-10 rounded-2xl bg-ivory/95 border border-hairline p-4 sm:p-6 shadow-sm">
+          <div class="text-center mb-5">
+            <p id="memoriesHeading" class="uppercase tracking-[0.25em] text-xs font-semibold text-maroon">
+              MORE MEMORIES
+            </p>
+            <p class="font-serif italic text-base sm:text-lg text-espresso/75 mt-0.5">
+              A few favourite moments from our engagement
+            </p>
+          </div>
+
+          <!-- Single aligned photo frame -->
+          <div id="carouselTrack" class="relative mx-auto w-full max-w-[360px] overflow-hidden rounded-xl border border-hairline bg-sand shadow-md touch-pan-y select-none">
+            <div id="carouselSlides" class="relative aspect-[3/4]">
+              <div class="memory-slide is-active" aria-hidden="false">
+                <img src="gallery-05-hands-detail.jpg" width="1800" height="2700" loading="eager" decoding="async" alt="Close-up of the bride's henna-decorated hand resting on the groom's sherwani" class="h-full w-full object-cover" />
+              </div>
+              <div class="memory-slide" aria-hidden="true">
+                <img src="gallery-04-couple-closeup.jpg" width="1800" height="2700" loading="lazy" decoding="async" alt="A close, joyful moment between the bride and groom" class="h-full w-full object-cover" />
+              </div>
+              <div class="memory-slide" aria-hidden="true">
+                <img src="gallery-03-bride-portrait.jpg" width="2000" height="3000" loading="lazy" decoding="async" alt="The bride in her purple silk saree and wedding jewellery" class="h-full w-full object-cover" />
+              </div>
+              <div class="memory-slide" aria-hidden="true">
+                <img src="gallery-02-wedding-ritual.jpg" width="2000" height="3000" loading="lazy" decoding="async" alt="The bride and groom share a tender moment during a wedding ritual" class="h-full w-full object-cover" />
+              </div>
+              <div class="memory-slide" aria-hidden="true">
+                <img src="gallery-01-groom-portrait.jpg" width="1800" height="2700" loading="lazy" decoding="async" alt="The groom smiling during the wedding celebration" class="h-full w-full object-cover" />
+              </div>
+            </div>
+          </div>
+          <!-- Pagination and playback controls -->
+          <div class="mt-2 flex items-center justify-center gap-4">
+            <div class="flex items-center justify-center gap-2" aria-label="Choose a photo">
+            <button
+              type="button"
+              data-slide="0"
+              aria-label="View wedding photo 1"
+              class="carousel-dot w-2.5 h-2.5 rounded-full bg-maroon transition-all"
+            ></button>
+            <button
+              type="button"
+              data-slide="1"
+              aria-label="View wedding photo 2"
+              class="carousel-dot w-2.5 h-2.5 rounded-full bg-hairline transition-all"
+            ></button>
+            <button
+              type="button"
+              data-slide="2"
+              aria-label="View wedding photo 3"
+              class="carousel-dot w-2.5 h-2.5 rounded-full bg-hairline transition-all"
+            ></button>
+            <button
+              type="button"
+              data-slide="3"
+              aria-label="View wedding photo 4"
+              class="carousel-dot w-2.5 h-2.5 rounded-full bg-hairline transition-all"
+            ></button>
+            <button
+              type="button"
+              data-slide="4"
+              aria-label="View wedding photo 5"
+              class="carousel-dot w-2.5 h-2.5 rounded-full bg-hairline transition-all"
+            ></button>
+            </div>
+            <button id="carouselToggle" type="button" aria-label="Pause slideshow" aria-pressed="true" class="min-h-10 rounded-full border border-hairline bg-sand px-3.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-maroon transition hover:bg-hairline/40 active:scale-95">
+              <span id="carouselToggleText">Pause</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- =======================================================
+             7. THE COUPLE SECTION
+             ======================================================= -->
+        <section aria-labelledby="coupleHeading" class="my-10 text-center">
+          <h2 id="coupleHeading" class="font-serif text-3xl sm:text-4xl font-semibold text-espresso">
+            The Couple
+          </h2>
+          <div class="my-3 h-px w-14 bg-gold mx-auto"></div>
+
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+            <!-- Groom -->
+            <div class="rounded-2xl bg-ivory/95 border border-hairline p-5 sm:p-6 shadow-xs">
+              <p class="uppercase tracking-[0.22em] text-[11px] font-semibold text-terracotta">
+                Groom
+              </p>
+              <h3 class="font-serif text-2xl font-semibold text-espresso mt-1.5">
+                S Ganesan
+              </h3>
+              <p class="font-serif text-sm sm:text-base text-espresso/75 mt-2 leading-relaxed">
+                <span class="block">Son of</span>
+                <span class="block"><strong>M Sivalingam</strong> &amp; <strong>S Selvakumari</strong></span>
+              </p>
+            </div>
+
+            <!-- Bride -->
+            <div class="rounded-2xl bg-ivory/95 border border-hairline p-5 sm:p-6 shadow-xs">
+              <p class="uppercase tracking-[0.22em] text-[11px] font-semibold text-terracotta">
+                Bride
+              </p>
+              <h3 class="font-serif text-2xl font-semibold text-espresso mt-1.5">
+                R Divyabharathi
+              </h3>
+              <p class="font-serif text-sm sm:text-base text-espresso/75 mt-2 leading-relaxed">
+                <span class="block">Daughter of</span>
+                <span class="block"><strong>R Rajasekaran</strong> &amp; <strong>R Sangeetha</strong></span>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="rsvpHeading" class="my-10 rounded-2xl bg-ivory/95 border border-hairline p-5 sm:p-7 shadow-sm">
+          <div class="text-center mb-5">
+            <p class="uppercase tracking-[0.25em] text-xs font-semibold text-maroon">KINDLY REPLY</p>
+            <h2 id="rsvpHeading" class="font-serif text-3xl sm:text-4xl font-semibold text-espresso mt-1">RSVP</h2>
+            <p class="font-serif italic text-base text-espresso/70 mt-1">Please let us know if you can join us</p>
+          </div>
+
+          <form id="rsvpForm" class="space-y-4" novalidate>
+            <div>
+              <label for="guestName" class="block text-sm font-semibold text-espresso mb-1.5">Your name</label>
+              <input id="guestName" name="guestName" type="text" autocomplete="name" required class="w-full rounded-xl border border-hairline bg-white/80 px-4 py-3 text-sm text-espresso focus:outline-none focus:ring-2 focus:ring-gold/50" />
+            </div>
+
+            <fieldset>
+              <legend class="block text-sm font-semibold text-espresso mb-2">Will you attend?</legend>
+              <div class="grid grid-cols-2 gap-2">
+                <label class="flex items-center gap-2 rounded-xl border border-hairline bg-white/70 p-3 text-sm text-espresso">
+                  <input type="radio" name="attendance" value="APPROVE ACCEPT" checked class="accent-maroon" />
+                  <span>Joyfully accepts</span>
+                </label>
+                <label class="flex items-center gap-2 rounded-xl border border-hairline bg-white/70 p-3 text-sm text-espresso">
+                  <input type="radio" name="attendance" value="DECLINE" class="accent-maroon" />
+                  <span>Regretfully declines</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend class="block text-sm font-semibold text-espresso mb-2">Events you plan to attend</legend>
+              <div class="space-y-2 text-sm text-espresso">
+                <label class="flex items-start gap-2 rounded-xl border border-hairline bg-white/70 p-3">
+                  <input type="checkbox" name="events" value="Chennai Reception – 24 Feb 2027" class="mt-0.5 accent-maroon" />
+                  <span>Chennai Reception · 24 February 2027</span>
+                </label>
+                <label class="flex items-start gap-2 rounded-xl border border-hairline bg-white/70 p-3">
+                  <input type="checkbox" name="events" value="Chennai Wedding – 25 Feb 2027" class="mt-0.5 accent-maroon" />
+                  <span>Wedding · 25 February 2027</span>
+                </label>
+                <label class="flex items-start gap-2 rounded-xl border border-hairline bg-white/70 p-3">
+                  <input type="checkbox" name="events" value="Hyderabad Reception – 3 Mar 2027" class="mt-0.5 accent-maroon" />
+                  <span>Hyderabad Reception · 3 March 2027</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div>
+              <label for="partySize" class="block text-sm font-semibold text-espresso mb-1.5">Number of guests</label>
+              <div class="flex items-center gap-2">
+                <button id="partyMinusBtn" type="button" aria-label="Decrease guest count" class="min-w-11 min-h-11 rounded-xl border border-hairline bg-sand text-maroon text-lg">−</button>
+                <select id="partySize" name="partySize" class="min-h-11 flex-1 rounded-xl border border-hairline bg-white/80 px-3 text-sm text-espresso focus:outline-none focus:ring-2 focus:ring-gold/50">
+                  <option value="1">1 guest</option>
+                  <option value="2">2 guests</option>
+                  <option value="3">3 guests</option>
+                  <option value="4">4 guests</option>
+                  <option value="5">5 guests</option>
+                  <option value="6">6 guests</option>
+                </select>
+                <button id="partyPlusBtn" type="button" aria-label="Increase guest count" class="min-w-11 min-h-11 rounded-xl border border-hairline bg-sand text-maroon text-lg">+</button>
+              </div>
+            </div>
+
+            <p id="rsvpErrorMsg" class="hidden rounded-xl border border-terracotta/30 bg-terracotta/10 p-3 text-sm text-maroon" role="alert">Please enter your name, then try again.</p>
+            <button type="submit" class="w-full min-h-12 rounded-xl bg-tile px-5 py-3 text-xs font-semibold uppercase tracking-widest text-ivory shadow-sm transition hover:bg-maroon active:scale-[0.985]">Send RSVP</button>
+            <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="absolute -left-[9999px] opacity-0" />
+          </form>
+
+          <div id="rsvpConfirmation" class="hidden rounded-2xl border border-gold/40 bg-sand/50 p-5 text-center" role="status" aria-live="polite">
+            <p class="uppercase tracking-[0.2em] text-xs font-semibold text-maroon">Thank you</p>
+            <h3 class="font-serif text-2xl font-semibold text-espresso mt-1">We received your RSVP</h3>
+            <p class="text-sm text-espresso/80 mt-2"><span id="confirmGuestName"></span>, <span id="confirmSummaryText"></span></p>
+            <button id="editRsvpBtn" type="button" class="mt-4 text-xs font-semibold uppercase tracking-wider text-maroon underline underline-offset-4">Edit response</button>
+          </div>
+        </section>
+      </main>
+
+      <!-- =========================================================
+           8. DARK FOOTER
+           ========================================================= -->
+      <footer class="bg-footerdark text-ivory text-center px-5 pt-10 safe-pb border-t border-gold/30">
+        <p class="uppercase tracking-[0.3em] text-[11px] font-semibold text-marigold">
+          WITH LOVE
+        </p>
+        <p class="font-serif text-3xl sm:text-4xl font-semibold mt-2 tracking-wide">
+          Divyabharathi &amp; Ganesan
+        </p>
+        <p class="font-serif italic text-lg sm:text-xl text-ivory/80 mt-1">
+          25th February 2027
+        </p>
+        <div class="my-5 h-px w-16 bg-gold/35 mx-auto"></div>
+        <p class="text-xs sm:text-sm font-semibold tracking-[0.22em] text-ivory/90 uppercase break-all">
+          #DIVYABHARATHIWEDSGANESAN
+        </p>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- =========================================================
+       EVENT CARD RITUAL & POSTER REVEAL
+       ========================================================= -->
+  <div id="eventExperienceModal" class="event-experience-modal fixed inset-0 z-[48] hidden flex items-center justify-center bg-espresso/80 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="experienceTitle">
+    <div class="relative flex max-h-[92vh] w-full max-w-[520px] flex-col items-center overflow-y-auto rounded-3xl border border-hairline bg-ivory px-5 pb-6 pt-12 text-center shadow-2xl sm:px-8">
+      <div id="revealCelebration" class="reveal-celebration-layer" aria-hidden="true"></div>
+      <button id="closeExperienceBtn" type="button" aria-label="Close event card" class="absolute right-3 top-3 z-20 flex min-h-11 min-w-11 items-center justify-center rounded-full border border-hairline bg-sand text-espresso transition active:scale-95">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 6-12 12M6 6l12 12"/></svg>
+      </button>
+      <p id="experienceEyebrow" class="text-[10px] font-semibold uppercase tracking-[0.24em] text-terracotta">A little celebration</p>
+      <h2 id="experienceTitle" class="mt-1 font-serif text-3xl font-semibold text-espresso">Make a wish</h2>
+
+      <section id="mixerInteraction" class="experience-panel hidden w-full" aria-label="DJ mixer interaction">
+        <p class="mx-auto mt-2 max-w-sm text-sm text-espresso/70">Drag the platter through a half turn to start the celebration.</p>
+        <div class="relative mx-auto mt-5 aspect-[1.4] w-[min(88vw,420px)] overflow-hidden rounded-[1.65rem] border border-[#8b613d] bg-[#2b1b15] p-1.5 shadow-[0_18px_38px_rgba(36,25,20,.28)]">
+          <svg class="absolute inset-0 h-full w-full" viewBox="0 0 420 300" aria-hidden="true">
+            <defs>
+              <linearGradient id="deckFace" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b27a48"/><stop offset=".45" stop-color="#75452d"/><stop offset="1" stop-color="#42251b"/></linearGradient>
+              <radialGradient id="vinylFace" cx=".34" cy=".26" r=".85"><stop stop-color="#56372a"/><stop offset=".64" stop-color="#241a17"/><stop offset="1" stop-color="#100d0c"/></radialGradient>
+              <linearGradient id="brassEdge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8e4a9"/><stop offset=".48" stop-color="#bd8240"/><stop offset="1" stop-color="#f0cf83"/></linearGradient>
+              <linearGradient id="screenGlow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8e4a9"/><stop offset="1" stop-color="#b77d43"/></linearGradient>
+            </defs>
+            <rect x="7" y="12" width="406" height="282" rx="34" fill="#2b1b15" stroke="#4b2a1d" stroke-width="5"/>
+            <rect x="12" y="10" width="396" height="270" rx="30" fill="url(#deckFace)" stroke="#4b2a1d" stroke-width="6"/>
+            <path d="M29 25h362" stroke="#f1d59a" stroke-opacity=".56" stroke-width="2" stroke-linecap="round"/>
+            <rect x="274" y="23" width="111" height="34" rx="17" fill="#573321" stroke="#d6aa66" stroke-width="2"/>
+            <text x="329" y="45" fill="#fff0cc" font-size="12" font-weight="600" font-family="serif" text-anchor="middle" letter-spacing="1.5">DJ · 01</text>
+            <g id="mixerArtworkPlatter" class="mixer-turntable-disc">
+              <circle cx="145" cy="153" r="122" fill="#2b1b15" stroke="#4b2a1d" stroke-width="7"/>
+              <circle cx="145" cy="153" r="112" fill="url(#vinylFace)" stroke="url(#brassEdge)" stroke-width="7"/>
+              <circle cx="145" cy="153" r="101" fill="none" stroke="#a98a69" stroke-opacity=".62" stroke-width="1.5" stroke-dasharray="1 5"/>
+              <circle cx="145" cy="153" r="90" fill="none" stroke="#80634b" stroke-opacity=".8" stroke-width="1.5"/>
+              <circle cx="145" cy="153" r="78" fill="none" stroke="#aa8b68" stroke-opacity=".65" stroke-width="1.5"/>
+              <circle cx="145" cy="153" r="67" fill="none" stroke="#80634b" stroke-opacity=".6" stroke-width="1.5"/>
+              <circle cx="145" cy="153" r="57" fill="#74372a" stroke="#4b2a1d" stroke-width="5"/>
+              <circle cx="145" cy="153" r="45" fill="#bd8042" stroke="#f4dda3" stroke-width="3"/>
+              <g fill="#f4dda3" stroke="#70452b" stroke-width="1.3" stroke-linejoin="round">
+                <path d="M145 111c-13 12-12 25 0 37 12-12 13-25 0-37Z"/>
+                <path d="M145 111c-13 12-12 25 0 37 12-12 13-25 0-37Z" transform="rotate(45 145 153)"/>
+                <path d="M145 111c-13 12-12 25 0 37 12-12 13-25 0-37Z" transform="rotate(90 145 153)"/>
+                <path d="M145 111c-13 12-12 25 0 37 12-12 13-25 0-37Z" transform="rotate(135 145 153)"/>
+                <path d="M145 111c-13 12-12 25 0 37 12-12 13-25 0-37Z" transform="rotate(180 145 153)"/>
+                <path d="M145 111c-13 12-12 25 0 37 12-12 13-25 0-37Z" transform="rotate(225 145 153)"/>
+                <path d="M145 111c-13 12-12 25 0 37 12-12 13-25 0-37Z" transform="rotate(270 145 153)"/>
+                <path d="M145 111c-13 12-12 25 0 37 12-12 13-25 0-37Z" transform="rotate(315 145 153)"/>
+              </g>
+              <circle cx="145" cy="153" r="12" fill="#7b3829" stroke="#f4dda3" stroke-width="2"/>
+              <path d="m145 143 3 7 8 3-8 3-3 7-3-7-8-3 8-3 3-7Z" fill="#f7e9c7"/>
+              <circle cx="145" cy="153" r="3" fill="#45251a"/>
+            </g>
+            <path d="M337 73 251 130" stroke="#4b2a1d" stroke-width="19" stroke-linecap="round"/>
+            <path d="M337 73 251 130" stroke="url(#brassEdge)" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="340" cy="68" r="19" fill="#75452d" stroke="#4b2a1d" stroke-width="5"/>
+            <circle cx="340" cy="68" r="8" fill="#edce8a" stroke="#6b432b" stroke-width="3"/>
+            <circle cx="251" cy="130" r="10" fill="#f6e5bb" stroke="#8b5d34" stroke-width="4"/>
+            <path d="M352 83q14 12 7 29" fill="none" stroke="#f3d999" stroke-width="4" stroke-linecap="round"/>
+            <g fill="#5a3424" stroke="#4b2a1d" stroke-width="5">
+              <circle cx="330" cy="139" r="19"/><circle cx="376" cy="139" r="19"/><circle cx="330" cy="193" r="19"/>
+            </g>
+            <g><circle cx="325" cy="133" r="5" fill="#eed391"/><circle cx="371" cy="133" r="5" fill="#d8b477"/><circle cx="325" cy="187" r="5" fill="#f3dfac"/></g>
+            <path d="M321 126a10 10 0 0 1 10 0m36 0a10 10 0 0 1 10 0m-53 54a10 10 0 0 1 10 0" fill="none" stroke="#f5e1b2" stroke-width="1.5"/>
+            <g class="mixer-radiance" fill="none" stroke="#edcb83" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"><path d="M269 81q-18 12 0 24m9-32q-25 20 0 40"/><path d="M281 202c-8-9-17-6-17 2 0 10 17 15 17 15s17-5 17-15c0-8-9-11-17-2Z" fill="#bd8042"/><path d="m270 253 7-13 7 13 13 7-13 7-7 13-7-13-13-7 13-7Z" fill="#e6c77d"/></g>
+            <path d="M365 214v40" stroke="#4b2a1d" stroke-width="7" stroke-linecap="round"/><path d="M365 227v10" stroke="#edcf8c" stroke-width="10" stroke-linecap="round"/>
+            <rect x="383" y="222" width="16" height="38" rx="7" fill="#5a3424" stroke="#4b2a1d" stroke-width="4"/>
+            <rect x="387" y="230" width="8" height="13" rx="4" fill="url(#screenGlow)"/>
+            <rect x="22" y="256" width="195" height="27" rx="13.5" fill="#573321" stroke="#e2bd79" stroke-width="2"/><text x="119" y="274" fill="#fff0cc" font-size="9" font-weight="600" font-family="serif" font-style="italic" text-anchor="middle" letter-spacing="1.4">DRAG TO SPIN</text>
+          </svg>
+          <div id="mixerPlatter" class="mixer-platter absolute left-[5.5%] top-[5%] z-10 h-[90%] w-[58%] rounded-full" role="slider" tabindex="0" aria-label="Mixer platter. Drag through a half turn" aria-valuemin="0" aria-valuemax="180" aria-valuenow="0"></div>
+        </div>
+        <div class="mx-auto mt-4 max-w-xs">
+          <div class="h-1.5 overflow-hidden rounded-full bg-sand"><div id="mixerProgress" class="h-full w-0 rounded-full bg-gold transition-[width] duration-100"></div></div>
+          <p id="mixerStatus" class="mt-2 text-xs font-medium text-espresso/65" aria-live="polite">0° of 180°</p>
+        </div>
+      </section>
+
+      <section id="weddingInstrumentInteraction" class="experience-panel hidden w-full" aria-label="Nadaswaram interaction">
+        <p class="mx-auto mt-2 max-w-sm text-sm text-espresso/70">Tap the nadaswaram three times to welcome the wedding card.</p>
+        <button id="nadaswaramButton" type="button" class="nadaswaram-button mx-auto mt-3 flex min-h-64 w-full max-w-sm flex-col items-center justify-center p-3 text-maroon active:scale-[0.99]">
+          <svg class="h-56 w-48 overflow-visible" viewBox="0 0 200 250" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="reedWood" x1=".1" y1=".2" x2=".9" y2=".8"><stop stop-color="#542616"/><stop offset=".24" stop-color="#aa6132"/><stop offset=".48" stop-color="#70351f"/><stop offset=".76" stop-color="#c17b42"/><stop offset="1" stop-color="#512418"/></linearGradient>
+              <linearGradient id="bellBrass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0d38b"/><stop offset=".28" stop-color="#a66d2f"/><stop offset=".55" stop-color="#f4dfa5"/><stop offset="1" stop-color="#8b5227"/></linearGradient>
+              <radialGradient id="reedHalo"><stop stop-color="#edd9b0" stop-opacity=".18"/><stop offset="1" stop-color="#edd9b0" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="101" cy="125" r="96" fill="url(#reedHalo)"/>
+            <circle cx="101" cy="125" r="78" stroke="#c39a57" stroke-opacity=".45"/>
+            <circle cx="101" cy="125" r="70" stroke="#c39a57" stroke-opacity=".22" stroke-dasharray="1 5"/>
+            <path d="M100 25C101 62 96 115 89 159L73 195C68 205 61 214 61 222c22 15 57 17 80 0-1-10-9-19-14-29l-20-35c-4-45-5-94-3-133H100Z" fill="url(#reedWood)" stroke="#502616" stroke-width="2"/>
+            <path d="M104 33c-1 39-4 85-10 126l-13 36c-3 8-8 15-9 22" stroke="#e0a466" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+            <path d="M99 26h14l2 11-16 1z" fill="url(#bellBrass)" stroke="#754624" stroke-width="2"/>
+            <ellipse cx="106" cy="25" rx="8" ry="4" fill="#3e2119" stroke="#d5b16c" stroke-width="2"/>
+            <path d="M90 86c8 4 18 4 27 0M87 112c9 4 20 4 30 0M83 141c10 4 22 4 33 0" stroke="url(#bellBrass)" stroke-width="4"/>
+            <path d="M84 88c10 4 21 4 31 0M81 114c10 4 22 4 34 0M78 143c11 4 23 4 36 0" stroke="#f2d69a" stroke-opacity=".65" stroke-width="1"/>
+            <g fill="#321b15" stroke="#e3b96f" stroke-width="1.5"><ellipse cx="99" cy="57" rx="2.7" ry="4"/><ellipse cx="104" cy="69" rx="2.7" ry="4"/><ellipse cx="101" cy="99" rx="3" ry="4"/><ellipse cx="98" cy="126" rx="3" ry="4"/><ellipse cx="95" cy="154" rx="3" ry="4"/><ellipse cx="91" cy="174" rx="3" ry="4"/></g>
+            <path d="M61 218c21-13 58-13 80 0l8 8c-25 18-72 18-97 0l9-8Z" fill="url(#bellBrass)" stroke="#78502c" stroke-width="2"/>
+            <ellipse cx="101" cy="229" rx="47" ry="10" fill="#6a361f" stroke="#f1d28a" stroke-width="3"/>
+            <ellipse cx="101" cy="230" rx="35" ry="5.5" fill="#2e211b" stroke="#b98542" stroke-width="1.5"/>
+            <path d="M47 105c-12-10-16-24-10-36m112 45c12-10 16-24 10-36" stroke="#bc9657" stroke-opacity=".65" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="m34 68 4-8 4 8 8 4-8 4-4 8-4-8-8-4 8-4Zm125 39 3-6 3 6 6 3-6 3-3 6-3-6-6-3 6-3Z" fill="#c59a53" fill-opacity=".85"/>
+          </svg>
+          <span class="mt-1 rounded-full border border-hairline bg-ivory/90 px-5 py-2 text-[10px] font-semibold uppercase tracking-[0.2em] shadow-sm">Tap nadaswaram</span>
+        </button>
+        <div class="mt-4 flex items-center justify-center gap-3" aria-label="Tap progress">
+          <span class="wedding-tap-dot h-2.5 w-2.5 rounded-full border border-gold"></span><span class="wedding-tap-dot h-2.5 w-2.5 rounded-full border border-gold"></span><span class="wedding-tap-dot h-2.5 w-2.5 rounded-full border border-gold"></span>
+        </div>
+        <p id="weddingTapStatus" class="mt-2 text-xs font-medium text-espresso/65" aria-live="polite">0 of 3 taps</p>
+        <p class="mt-3 text-[10px] text-espresso/45">Temporary placeholder tone</p>
+      </section>
+
+      <section id="wineCheersInteraction" class="experience-panel hidden w-full" aria-label="Reception toast interaction">
+        <p class="mx-auto mt-2 max-w-sm text-sm text-espresso/70">Tap to cheers and reveal the Hyderabad reception card.</p>
+        <button id="wineCheersButton" type="button" class="wine-glasses relative mx-auto mt-2 flex min-h-56 w-full max-w-sm items-center justify-center p-4 active:scale-[0.99]" aria-label="Tap the glasses to cheers">
+          <svg class="h-52 w-full max-w-[310px] overflow-visible" viewBox="0 0 260 205" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="crystal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".82"/><stop offset=".24" stop-color="#cce6f0" stop-opacity=".34"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset=".78" stop-color="#bbd0da" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient>
+              <linearGradient id="cabernet" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d54855"/><stop offset=".35" stop-color="#8f1f35"/><stop offset="1" stop-color="#421a2b"/></linearGradient>
+              <linearGradient id="stemGlass" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity=".8"/><stop offset=".5" stop-color="#dcebf0" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity=".85"/></linearGradient>
+              <filter id="glassShadow" x="-.3" y="-.2" width="1.6" height="1.6"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#512530" flood-opacity=".18"/></filter>
+            </defs>
+            <ellipse cx="130" cy="183" rx="91" ry="8" fill="#8b3940" fill-opacity=".12"/>
+            <g class="toast-glass" filter="url(#glassShadow)">
+              <path d="M31 22h77l-8 52c-3 22-16 34-31 34S40 96 37 74l-6-52Z" fill="url(#crystal)" stroke="#f8ffff" stroke-width="2.4"/>
+              <path d="m37 59 64 1-2 15c-3 20-14 29-30 29S43 93 40 74l-3-15Z" fill="url(#cabernet)" fill-opacity=".93"/>
+              <path d="M38 59c18 5 43 6 63 1" stroke="#f0b0b0" stroke-opacity=".72" stroke-width="2"/>
+              <path d="M39 31c8 2 12 12 13 24m8 42c-7-5-10-13-11-21" stroke="#fff" stroke-opacity=".82" stroke-width="3" stroke-linecap="round"/>
+              <path d="M70 108v51" stroke="url(#stemGlass)" stroke-width="4" stroke-linecap="round"/>
+              <path d="M70 111v44" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>
+              <path d="M45 162c14-5 36-5 51 0l11 7c-19 8-54 8-74 0l12-7Z" fill="url(#crystal)" stroke="#f8ffff" stroke-width="2"/>
+              <path d="M47 164c14 4 32 4 46 0" stroke="#fff" stroke-opacity=".82" stroke-width="1.5"/>
+              <ellipse cx="69" cy="22" rx="38.5" ry="4" stroke="#fff" stroke-width="2.2"/>
+            </g>
+            <g class="toast-glass" filter="url(#glassShadow)">
+              <path d="M151 22h77l-8 52c-3 22-16 34-31 34s-29-12-32-34l-6-52Z" fill="url(#crystal)" stroke="#f8ffff" stroke-width="2.4"/>
+              <path d="m157 59 64 1-2 15c-3 20-14 29-30 29s-29-12-31-30l-3-15Z" fill="url(#cabernet)" fill-opacity=".93"/>
+              <path d="M158 59c18 5 43 6 63 1" stroke="#f0b0b0" stroke-opacity=".72" stroke-width="2"/>
+              <path d="M159 31c8 2 12 12 13 24m8 42c-7-5-10-13-11-21" stroke="#fff" stroke-opacity=".82" stroke-width="3" stroke-linecap="round"/>
+              <path d="M190 108v51" stroke="url(#stemGlass)" stroke-width="4" stroke-linecap="round"/>
+              <path d="M190 111v44" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>
+              <path d="M165 162c14-5 36-5 51 0l11 7c-19 8-54 8-74 0l12-7Z" fill="url(#crystal)" stroke="#f8ffff" stroke-width="2"/>
+              <path d="M167 164c14 4 32 4 46 0" stroke="#fff" stroke-opacity=".82" stroke-width="1.5"/>
+              <ellipse cx="189" cy="22" rx="38.5" ry="4" stroke="#fff" stroke-width="2.2"/>
+            </g>
+            <g class="toast-spark" stroke="#e2ad4c" stroke-width="2.5" stroke-linecap="round"><path d="M130 39v20M120 49h20M123 42l14 14M137 42l-14 14"/></g>
+          </svg>
+        </button>
+        <p class="mt-4 text-xs font-medium text-espresso/65">A toast to love and new beginnings</p>
+      </section>
+
+      <section id="eventPosterReveal" class="experience-poster-view hidden w-full" aria-label="Event poster reveal">
+        <p class="mt-2 text-sm text-espresso/70">Your invitation is ready. Tap the card to see event details.</p>
+        <button id="revealedPosterButton" type="button" class="mx-auto mt-4 block w-full max-w-[380px] overflow-hidden rounded-xl shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-gold" aria-label="Open event details">
+          <img id="experiencePoster" src="" alt="Revealed event invitation poster" class="mx-auto max-h-[68vh] w-full object-contain" />
+        </button>
+        <p class="mt-3 text-[10px] font-semibold uppercase tracking-[0.18em] text-maroon/70">Tap poster for details</p>
+      </section>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       EVENT DETAILS & QUICK ACTIONS BOTTOM SHEET MODAL
+       ========================================================= -->
+  <div
+    id="eventActionModal"
+    class="event-action-modal fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-espresso/75 backdrop-blur-xs p-0 sm:p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="modalEventTitle"
+  >
+    <div class="wedding-modal-petals" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    <div class="event-modal-sheet relative z-10 w-full max-w-[520px] rounded-t-3xl sm:rounded-3xl bg-ivory border border-hairline shadow-2xl p-6 sm:p-7 text-espresso max-h-[90vh] overflow-y-auto">
+      <!-- Top Drag Handle & Close Button -->
+      <div class="w-10 h-1 rounded-full bg-hairline mx-auto mb-4 sm:hidden"></div>
+      <button
+        id="closeEventModalBtn"
+        type="button"
+        aria-label="Close event details"
+        class="absolute top-4 right-4 min-w-[44px] min-h-[44px] rounded-full bg-sand border border-hairline flex items-center justify-center text-espresso hover:border-maroon active:scale-95 transition"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <p id="modalEventSubtitle" class="uppercase tracking-[0.22em] text-[11px] font-semibold text-terracotta">
+        Event Details
+      </p>
+      <h3 id="modalEventTitle" class="font-serif text-3xl font-semibold text-espresso mt-1">
+        Wedding Ceremony
+      </h3>
+      <p id="modalEventDate" class="text-sm font-medium text-maroon mt-1">
+        Thursday, 25 February 2027 &bull; 7:30 AM–9:00 AM
+      </p>
+
+      <div class="my-4 h-px w-full bg-hairline/70"></div>
+
+      <!-- Detailed Schedule, Attire & Hospitality Info -->
+      <div class="space-y-3 text-left text-sm">
+        <div class="rounded-xl bg-sand/70 border border-hairline p-3.5">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-maroon">Venue &amp; City</p>
+          <p id="modalEventLocation" class="font-medium text-espresso mt-0.5">Shanthi Shesha Mahal (S.S. Mahal), No. 72, Perambur Redhills High Road, Rajan Nagar, Lakshmipuram, Chennai 600 099</p>
+        </div>
+
+        <div class="rounded-xl bg-sand/70 border border-hairline p-3.5">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-maroon">Suggested Attire</p>
+          <p id="modalEventAttire" class="text-espresso/90 mt-0.5">Traditional Kanjeevaram Silks &amp; Veshti</p>
+        </div>
+
+        <div class="rounded-xl bg-sand/70 border border-hairline p-3.5">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-maroon">Celebration Highlights</p>
+          <p id="modalEventHighlights" class="text-espresso/90 mt-0.5">Mangala Vadhyam, Muhurtham rituals followed by traditional South Indian feast.</p>
+        </div>
+      </div>
+
+      <!-- Interactive Quick Actions Grid -->
+      <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        <button
+          id="modalAddCalendarBtn"
+          type="button"
+          class="min-h-[48px] rounded-xl bg-tile hover:bg-maroon active:scale-[0.98] text-ivory text-xs font-semibold uppercase tracking-wider px-4 py-3 flex items-center justify-center gap-2 transition shadow-sm"
+        >
+          <span>Add to Calendar</span>
+        </button>
+
+        <a
+          id="modalDirectionsLink"
+          href="https://www.google.com/maps/search/?api=1&query=Chennai+Tamil+Nadu"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="min-h-[48px] rounded-xl bg-sand hover:bg-hairline/50 border border-hairline text-espresso text-xs font-semibold uppercase tracking-wider px-4 py-3 flex items-center justify-center gap-2 transition"
+        >
+          <span>Open in Maps</span>
+        </a>
+
+        <button
+          id="modalQuickRsvpBtn"
+          type="button"
+          class="min-h-[48px] rounded-xl bg-sand hover:bg-hairline/50 border border-hairline text-maroon text-xs font-semibold uppercase tracking-wider px-4 py-3 flex items-center justify-center gap-2 transition"
+        >
+          <span>RSVP for This Event</span>
+        </button>
+
+        <button
+          id="modalShareEventBtn"
+          type="button"
+          class="min-h-[48px] rounded-xl bg-sand hover:bg-hairline/50 border border-hairline text-espresso text-xs font-semibold uppercase tracking-wider px-4 py-3 flex items-center justify-center gap-2 transition"
+        >
+          <span id="modalShareLabel">Share Event Card</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: ENVELOPE, AMBIENT CHIME, COUNTDOWN, SCRATCH, CAROUSEL, RSVP
+       ========================================================= -->
+  <script>
+    // Reveal each major section as it enters the viewport.
+    (function initScrollReveal() {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduceMotion || !('IntersectionObserver' in window)) return;
+
+      const revealTargets = document.querySelectorAll(
+        '#mainInvitation > header, #mainInvitation > section:not(#eventsSchedule):not(#save-the-date), #eventsSchedule > div:first-child, #eventsSchedule .event-tap-card, .parchment-bg > footer'
+      );
+      if (!revealTargets.length) return;
+
+      document.documentElement.classList.add('reveal-enabled');
+      const observer = new IntersectionObserver((entries, currentObserver) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            currentObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -8% 0px' });
+
+      revealTargets.forEach((section) => {
+        section.classList.add('scroll-reveal');
+        observer.observe(section);
+      });
+
+      const saveDateSection = document.getElementById('save-the-date');
+      if (saveDateSection) {
+        saveDateSection.classList.add('scroll-reveal');
+        const revealAfterScroll = () => {
+          if (window.scrollY <= 48) return;
+          saveDateSection.classList.add('is-visible');
+          window.removeEventListener('scroll', revealAfterScroll);
+        };
+        if (window.scrollY > 48) {
+          saveDateSection.classList.add('is-visible');
+        } else {
+          window.addEventListener('scroll', revealAfterScroll, { passive: true });
+        }
+      }
+    })();
+
+    // =========================================================================
+    // 1. WEDDING PLAYLIST WITH SYNTHESIZED CELEBRATION CUES
+    // =========================================================================
+    let audioCtx = null;
+    let isAudioPlaying = false;
+
+    const audioToggleBtn = document.getElementById('audioToggleBtn');
+    const audioStatusLabel = document.getElementById('audioStatusLabel');
+    const bellIconWrap = document.getElementById('bellIconWrap');
+    const weddingTracks = [
+      'music-01-mube-vaa.mp3',
+      'music-02-kadhalar-dhinam.mp3',
+      'music-03-reelaudio.mp3',
+      'music-04-ghilli-love-bgm.mp3'
+    ];
+    const weddingMusic = new Audio();
+    weddingMusic.preload = 'auto';
+    weddingMusic.volume = 0.7;
+    let currentTrackIndex = -1;
+
+    function triggerChimeNote(freq, duration = 2.4, volume = 0.045) {
+      try {
+        if (!audioCtx) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          audioCtx = new AudioContextClass();
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const overtone = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+
+        overtone.type = 'triangle';
+        overtone.frequency.setValueAtTime(freq * 2, now);
+
+        const overtoneGain = audioCtx.createGain();
+        overtoneGain.gain.setValueAtTime(0.18, now);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(volume, now + 0.04);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+        osc.connect(gain);
+        overtone.connect(overtoneGain);
+        overtoneGain.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        osc.start(now);
+        overtone.start(now);
+        osc.stop(now + duration + 0.05);
+        overtone.stop(now + duration + 0.05);
+      } catch (err) {
+        // Ignore Web Audio restrictions before user interaction
+      }
+    }
+
+    function startAmbientAudio() {
+      if (isAudioPlaying) return;
+      if (currentTrackIndex < 0) {
+        currentTrackIndex = Math.floor(Math.random() * weddingTracks.length);
+      }
+      isAudioPlaying = true;
+      if (audioStatusLabel) audioStatusLabel.textContent = 'Sound On';
+      if (audioToggleBtn) audioToggleBtn.setAttribute('aria-label', 'Mute wedding music');
+      if (bellIconWrap) {
+        bellIconWrap.classList.add('text-terracotta');
+        bellIconWrap.classList.remove('audio-is-muted');
+      }
+      weddingMusic.src = weddingTracks[currentTrackIndex];
+      weddingMusic.play().catch(() => stopAmbientAudio());
+    }
+
+    function stopAmbientAudio() {
+      isAudioPlaying = false;
+      weddingMusic.pause();
+      if (audioStatusLabel) audioStatusLabel.textContent = 'Sound Off';
+      if (audioToggleBtn) {
+        audioToggleBtn.setAttribute('aria-label', 'Play wedding music');
+        audioToggleBtn.classList.remove('audio-mute-feedback');
+        void audioToggleBtn.offsetWidth;
+        audioToggleBtn.classList.add('audio-mute-feedback');
+      }
+      if (bellIconWrap) {
+        bellIconWrap.classList.remove('text-terracotta');
+        bellIconWrap.classList.add('audio-is-muted');
+      }
+    }
+
+    weddingMusic.addEventListener('ended', () => {
+      if (!isAudioPlaying) return;
+      currentTrackIndex = (currentTrackIndex + 1) % weddingTracks.length;
+      weddingMusic.src = weddingTracks[currentTrackIndex];
+      weddingMusic.play().catch(() => stopAmbientAudio());
+    });
+
+    weddingMusic.addEventListener('error', () => {
+      if (isAudioPlaying) stopAmbientAudio();
+    });
+
+    if (audioToggleBtn) {
+      audioToggleBtn.addEventListener('click', () => {
+        if (isAudioPlaying) {
+          stopAmbientAudio();
+        } else {
+          startAmbientAudio();
+        }
+      });
+    }
+
+    // =========================================================================
+    // 2. CONTINUOUS FALLING FLOWERS & PETALS FROM ABOVE
+    // =========================================================================
+    let triggerFlowerBurst = function () {};
+    let startFlowerShower = function () {};
+    let openTriggered = false;
+    let refreshScratchCanvas = function () {};
+
+    (function initGlobalFlowerShower() {
+      const container = document.getElementById('globalFlowerShower');
+      if (!container) return;
+
+      const flowerSVGs = [
+        // Golden Marigold Blossom
+        `<svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#E5A93C"/><circle cx="12" cy="12" r="6" fill="#D97A24"/><circle cx="12" cy="12" r="2.5" fill="#8C2323"/></svg>`,
+        // Crimson Rose Petal
+        `<svg width="18" height="22" viewBox="0 0 20 24"><path d="M10 2 C17 7, 17 17, 10 22 C3 17, 3 7, 10 2 Z" fill="#A8382B"/></svg>`,
+        // White Jasmine Blossom
+        `<svg width="18" height="18" viewBox="0 0 24 24"><circle cx="12" cy="6" r="3.5" fill="#FAF6EE"/><circle cx="18" cy="12" r="3.5" fill="#FAF6EE"/><circle cx="12" cy="18" r="3.5" fill="#FAF6EE"/><circle cx="6" cy="12" r="3.5" fill="#FAF6EE"/><circle cx="12" cy="12" r="2.2" fill="#E5A93C"/></svg>`
+      ];
+
+      function createFlowerNode(isBurst = false) {
+        const maxFlowers = isBurst ? 18 : 5;
+        if (container.childElementCount >= maxFlowers) return;
+        const el = document.createElement('div');
+        el.className = 'falling-flower-item';
+        el.innerHTML = flowerSVGs[Math.floor(Math.random() * flowerSVGs.length)];
+
+        const leftPct = Math.random() * 100;
+        const swayPx = Math.round((Math.random() - 0.5) * 70);
+        const duration = isBurst ? (4.5 + Math.random() * 2).toFixed(2) : (9 + Math.random() * 3).toFixed(2);
+        const scale = (0.7 + Math.random() * 0.55).toFixed(2);
+
+        el.style.left = `${leftPct}%`;
+        el.style.transform = `scale(${scale})`;
+        el.style.setProperty('--sway-x', `${swayPx}px`);
+        el.style.setProperty('--burst-x', `${swayPx * 1.5}px`);
+        el.style.animation = `${isBurst ? 'flowerBurstFall' : 'flowerDriftFall'} ${duration}s linear forwards`;
+
+        container.appendChild(el);
+        setTimeout(() => el.remove(), parseFloat(duration) * 1000 + 200);
+      }
+
+      // Keep a small ambient shower running after the envelope opens.
+      let flowerTimer = null;
+      let showerRequested = false;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function stopFlowerShower() {
+        if (flowerTimer) {
+          clearInterval(flowerTimer);
+          flowerTimer = null;
+        }
+      }
+
+      function runFlowerShower() {
+        if (!showerRequested || reduceMotion || document.hidden || flowerTimer) return;
+        createFlowerNode(false);
+        flowerTimer = setInterval(() => createFlowerNode(false), 2400);
+      }
+
+      startFlowerShower = function () {
+        showerRequested = true;
+        runFlowerShower();
+      };
+
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) stopFlowerShower();
+        else runFlowerShower();
+      });
+
+      // Limit celebratory bursts so they remain smooth on phones.
+      triggerFlowerBurst = function (count = 22) {
+        if (reduceMotion) return;
+        const reducedCount = Math.min(count, 12);
+        for (let i = 0; i < reducedCount; i++) {
+          setTimeout(() => createFlowerNode(true), i * 75);
+        }
+      };
+    })();
+
+    // =========================================================================
+    // 2B. PHYSICS-BASED CONFETTI, RIBBONS & MARIGOLD/ROSE PETAL CANNON POP
+    // =========================================================================
+    const triggerSaveTheDateCelebration = (function initCelebrationPhysics() {
+      const burstCanvas = document.getElementById('celebrationBurstCanvas');
+      if (!burstCanvas) return function () {};
+      const bCtx = burstCanvas.getContext('2d');
+      let particles = [];
+      let rafId = null;
+
+      function resizeBurstCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        burstCanvas.width = Math.round(window.innerWidth * dpr);
+        burstCanvas.height = Math.round(window.innerHeight * dpr);
+        bCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      resizeBurstCanvas();
+      window.addEventListener('resize', resizeBurstCanvas);
+
+      const palette = [
+        { fill: '#D4942A', stroke: '#8C5A1D' }, // Antique gold
+        { fill: '#F2D58F', stroke: '#B98639' }, // Soft foil gold
+        { fill: '#7A1F1D', stroke: '#4E1416' }, // Deep garnet
+        { fill: '#A8382B', stroke: '#6E1D1B' }, // Wedding red
+        { fill: '#C65A3A', stroke: '#76261F' }  // Burnished red
+      ];
+
+      function spawnParticle(originX, originY, angleRad, speed, kind) {
+        const color = palette[Math.floor(Math.random() * palette.length)];
+        return {
+          x: originX,
+          y: originY,
+          vx: Math.cos(angleRad) * speed + (Math.random() - 0.5) * 0.9,
+          vy: Math.sin(angleRad) * speed - (0.8 + Math.random() * 1.4),
+          gravity: kind === 'petal' ? 0.12 + Math.random() * 0.04 : 0.17 + Math.random() * 0.05,
+          drag: kind === 'petal' ? 0.972 : 0.979,
+          size: kind === 'sparkle' ? 2.5 + Math.random() * 2 : 4 + Math.random() * 4,
+          rotation: Math.random() * Math.PI * 2,
+          vRot: (Math.random() - 0.5) * 0.24,
+          flutterPhase: Math.random() * Math.PI * 2,
+          flutterSpeed: 0.09 + Math.random() * 0.08,
+          alpha: 1,
+          decay: 0.014 + Math.random() * 0.006,
+          kind,
+          color
+        };
+      }
+
+      function drawParticle(p) {
+        bCtx.save();
+        bCtx.globalAlpha = Math.max(0, p.alpha);
+        bCtx.translate(p.x, p.y);
+        const flutterScale = Math.cos(p.flutterPhase);
+        bCtx.rotate(p.rotation);
+
+        if (p.kind === 'ribbon') {
+          bCtx.scale(1, Math.max(0.28, Math.abs(flutterScale)));
+          bCtx.fillStyle = p.color.fill;
+          bCtx.fillRect(-p.size * 0.9, -p.size * 0.35, p.size * 1.8, p.size * 0.7);
+          bCtx.strokeStyle = p.color.stroke;
+          bCtx.lineWidth = 0.6;
+          bCtx.strokeRect(-p.size * 0.9, -p.size * 0.35, p.size * 1.8, p.size * 0.7);
+        } else if (p.kind === 'petal') {
+          bCtx.scale(Math.max(0.35, Math.abs(flutterScale)), 1);
+          bCtx.beginPath();
+          bCtx.moveTo(0, -p.size);
+          bCtx.bezierCurveTo(p.size * 0.85, -p.size * 0.5, p.size * 0.75, p.size * 0.65, 0, p.size);
+          bCtx.bezierCurveTo(-p.size * 0.75, p.size * 0.65, -p.size * 0.85, -p.size * 0.5, 0, -p.size);
+          bCtx.fillStyle = p.color.fill;
+          bCtx.fill();
+        } else {
+          // 4-point golden sparkle star
+          const s = p.size * (0.75 + 0.35 * Math.sin(p.flutterPhase * 2));
+          bCtx.fillStyle = p.color.fill;
+          bCtx.beginPath();
+          bCtx.moveTo(0, -s);
+          bCtx.quadraticCurveTo(0, 0, s, 0);
+          bCtx.quadraticCurveTo(0, 0, 0, s);
+          bCtx.quadraticCurveTo(0, 0, -s, 0);
+          bCtx.quadraticCurveTo(0, 0, 0, -s);
+          bCtx.fill();
+        }
+
+        bCtx.restore();
+      }
+
+      function animateParticles() {
+        bCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.vx *= p.drag;
+          p.vy = p.vy * p.drag + p.gravity;
+          p.flutterPhase += p.flutterSpeed;
+          p.x += p.vx + Math.sin(p.flutterPhase) * (p.kind === 'petal' ? 1.15 : 0.45);
+          p.y += p.vy;
+          p.rotation += p.vRot;
+          p.alpha -= p.decay;
+
+          if (p.alpha <= 0 || p.y > window.innerHeight + 40) {
+            particles.splice(i, 1);
+          } else {
+            drawParticle(p);
+          }
+        }
+
+        if (particles.length > 0) {
+          rafId = requestAnimationFrame(animateParticles);
+        } else {
+          rafId = null;
+          bCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        }
+      }
+
+      return function fireCelebration(targetEl) {
+        resizeBurstCanvas();
+        const rect = targetEl
+          ? targetEl.getBoundingClientRect()
+          : {
+              left: window.innerWidth * 0.2,
+              right: window.innerWidth * 0.8,
+              top: window.innerHeight * 0.3,
+              bottom: window.innerHeight * 0.55,
+              width: window.innerWidth * 0.6,
+              height: window.innerHeight * 0.25
+            };
+
+        const centerX = rect.left + rect.width / 2;
+        const centerY = rect.top + rect.height / 2;
+        // A brief, low-key spray of red petals and gold flecks from the card.
+        for (let i = 0; i < 26; i++) {
+          const angle = -Math.PI * 0.9 + Math.random() * Math.PI * 0.8;
+          const speed = 2.5 + Math.random() * 4.2;
+          const kind = i % 5 === 0 ? 'sparkle' : 'petal';
+          particles.push(spawnParticle(centerX, centerY, angle, speed, kind));
+        }
+
+        if (!rafId) {
+          rafId = requestAnimationFrame(animateParticles);
+        }
+      };
+    })();
+
+    (function initEnvelopeOverlay() {
+      const envelopeOverlay = document.getElementById('envelopeOverlay');
+      const envelopeCard = document.getElementById('envelopeCard');
+      const openEnvelopeBtn = document.getElementById('openEnvelopeBtn');
+      const petalContainer = document.getElementById('petalContainer');
+
+      if (!envelopeOverlay) return;
+
+      // Lock body scroll while envelope overlay is visible
+      document.body.style.overflow = 'hidden';
+
+      // Spawn decorative falling petals (strictly pointer-events: none)
+      if (petalContainer) {
+        const petalColors = ['#E5A93C', '#D97A24', '#C7493A', '#F4C96B'];
+        for (let i = 0; i < 16; i++) {
+          const petal = document.createElement('span');
+          const size = 8 + Math.round(Math.random() * 8);
+          const left = Math.round(Math.random() * 100);
+          const delay = (Math.random() * 5).toFixed(2);
+          const duration = (6 + Math.random() * 5).toFixed(2);
+          const color = petalColors[i % petalColors.length];
+
+          petal.style.cssText = `
+            position: absolute;
+            top: -24px;
+            left: ${left}%;
+            width: ${size}px;
+            height: ${Math.round(size * 0.7)}px;
+            background: ${color};
+            border-radius: 70% 30% 70% 30%;
+            opacity: 0.75;
+            pointer-events: none;
+            animation: petalFall ${duration}s linear ${delay}s infinite;
+          `;
+          petalContainer.appendChild(petal);
+        }
+
+        // Inject petal fall keyframes once
+        if (!document.getElementById('petalKeyframes')) {
+          const styleEl = document.createElement('style');
+          styleEl.id = 'petalKeyframes';
+          styleEl.textContent = `
+            @keyframes petalFall {
+              0% { transform: translate3d(0, -10px, 0) rotate(0deg); opacity: 0; }
+              15% { opacity: 0.8; }
+              85% { opacity: 0.75; }
+              100% { transform: translate3d(35px, 105vh, 0) rotate(320deg); opacity: 0; }
+            }
+          `;
+          document.head.appendChild(styleEl);
+        }
+      }
+
+      function openEnvelope(e) {
+        if (e && e.cancelable && e.type === 'touchend') {
+          e.preventDefault();
+        }
+        if (openTriggered) return;
+        openTriggered = true;
+
+        // Play celebratory opening chime & start ambient audio
+        triggerChimeNote(523.25, 1.8, 0.06);
+        setTimeout(() => triggerChimeNote(659.25, 2.0, 0.05), 140);
+        startAmbientAudio();
+
+        // Hinge the flap upward, bring the invitation forward, then uncover the page.
+        envelopeOverlay.classList.add('envelope-opened');
+
+        // Re-render scratch-to-reveal canvas so its dimensions are guaranteed non-zero
+        if (typeof refreshScratchCanvas === 'function') {
+          refreshScratchCanvas();
+        }
+
+        // Unlock body scroll and hide overlay cleanly after animation completes
+        setTimeout(() => {
+          document.body.style.overflow = '';
+          document.body.style.overflowY = 'auto';
+          envelopeOverlay.style.display = 'none';
+          if (typeof startFlowerShower === 'function') {
+            startFlowerShower();
+          }
+          if (typeof refreshScratchCanvas === 'function') {
+            refreshScratchCanvas();
+          }
+        }, 3300);
+      }
+
+      // Attach conflict-free listeners (click, touchend, pointerup, pointermove)
+      // WITHOUT setPointerCapture or high drag thresholds that swallow short taps
+      const targets = [openEnvelopeBtn, envelopeCard, envelopeOverlay].filter(Boolean);
+      let startX = null;
+      let startY = null;
+
+      targets.forEach((el) => {
+        el.addEventListener('click', openEnvelope);
+        el.addEventListener('touchend', openEnvelope, { passive: false });
+        el.addEventListener('pointerup', openEnvelope);
+      });
+
+      if (envelopeCard) {
+        envelopeCard.addEventListener('pointerdown', (e) => {
+          startX = e.clientX;
+          startY = e.clientY;
+        });
+
+        envelopeCard.addEventListener('pointermove', (e) => {
+          if (openTriggered || startX === null || startY === null) return;
+          const dx = Math.abs(e.clientX - startX);
+          const dy = Math.abs(e.clientY - startY);
+          // Any small swipe/drag gesture (8px+) immediately breaks the seal & opens
+          if (dx > 8 || dy > 8) {
+            openEnvelope();
+          }
+        });
+      }
+    })();
+
+    // =========================================================================
+    // 3. LIVE COUNTDOWN TIMER (TARGET: FEB 25, 2027 09:00:00 IST)
+    // =========================================================================
+    const weddingTargetDate = new Date('2027-02-25T09:00:00+05:30').getTime();
+
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = Math.max(0, weddingTargetDate - now);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cd-days').textContent = String(days).padStart(3, '0');
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+      document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // =========================================================================
+    // 3B. INTERACTIVE SCRATCH-TO-REVEAL FOIL CANVAS
+    // =========================================================================
+    (function initScratchToReveal() {
+      const container = document.getElementById('scratch-card-container');
+      const scratchSurface = document.getElementById('scratch-surface');
+      const canvas = document.getElementById('scratch-canvas');
+      const sparklesLayer = document.getElementById('scratch-sparkles');
+      const statusText = document.getElementById('scratch-status-text');
+      const fallbackBtn = document.getElementById('scratch-fallback-btn');
+
+      if (!container || !scratchSurface || !canvas) return;
+      const ctx = canvas.getContext('2d', { willReadFrequently: true });
+      if (!ctx) return;
+
+      // Keep progress on a separate, image-free canvas so its pixel reads stay
+      // independent of the visible foil texture and its decorative artwork.
+      const progressCanvas = document.createElement('canvas');
+      const progressCtx = progressCanvas.getContext('2d', { willReadFrequently: true });
+      if (!progressCtx) return;
+
+      let isRevealed = false;
+      let isScratching = false;
+      let lastPoint = null;
+      let strokeCounter = 0;
+
+      // Play one soft bell note when the date is revealed.
+      function playRevealChime() {
+        triggerChimeNote(659.25, 1.3, 0.025);
+      }
+
+      // Draw a textured gold foil over the center panel.
+      function renderFoilTexture() {
+        if (isRevealed) return;
+        // Use the actual inner box dimensions so small screens do not leave
+        // an un-scratchable strip caused by a minimum canvas width.
+        const width = Math.max(1, scratchSurface.clientWidth);
+        const height = Math.max(1, scratchSurface.clientHeight);
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.globalCompositeOperation = 'source-over';
+        ctx.globalAlpha = 1;
+
+        progressCanvas.width = width * dpr;
+        progressCanvas.height = height * dpr;
+        progressCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        progressCtx.globalCompositeOperation = 'source-over';
+        progressCtx.fillStyle = '#000';
+        progressCtx.fillRect(0, 0, width, height);
+
+        const foil = ctx.createLinearGradient(0, 0, width, height);
+        foil.addColorStop(0, '#A96B20');
+        foil.addColorStop(0.18, '#D7A443');
+        foil.addColorStop(0.38, '#F2D07A');
+        foil.addColorStop(0.56, '#BD812B');
+        foil.addColorStop(0.76, '#E9BD5F');
+        foil.addColorStop(1, '#9B5F1C');
+        ctx.fillStyle = foil;
+        ctx.fillRect(0, 0, width, height);
+
+        const softShade = ctx.createLinearGradient(0, 0, 0, height);
+        softShade.addColorStop(0, 'rgba(255, 247, 212, 0.22)');
+        softShade.addColorStop(0.48, 'rgba(255, 255, 255, 0)');
+        softShade.addColorStop(1, 'rgba(76, 39, 10, 0.22)');
+        ctx.fillStyle = softShade;
+        ctx.fillRect(0, 0, width, height);
+
+        // Fine horizontal brushing and a restrained metallic grain.
+        for (let y = 1; y < height; y += 3) {
+          const light = Math.random() > 0.52;
+          ctx.strokeStyle = light ? 'rgba(255, 247, 210, 0.18)' : 'rgba(94, 51, 13, 0.10)';
+          ctx.lineWidth = 0.55;
+          ctx.beginPath();
+          ctx.moveTo(0, y + Math.random());
+          ctx.lineTo(width, y + Math.random());
+          ctx.stroke();
+        }
+        const grainCount = Math.round((width * height) / 185);
+        for (let i = 0; i < grainCount; i++) {
+          ctx.fillStyle = Math.random() > 0.54
+            ? 'rgba(255, 247, 210, 0.18)'
+            : 'rgba(94, 51, 13, 0.10)';
+          ctx.fillRect(Math.random() * width, Math.random() * height, 0.7, 0.7);
+        }
+
+        // Hairline frame, like lightly engraved foil stock.
+      }
+
+      // Spawn delicate gold sparkle particles at pointer coordinates
+      function spawnSparkle(x, y) {
+        if (!sparklesLayer || Math.random() > 0.12) return;
+        const dot = document.createElement('span');
+        dot.className = 'scratch-sparkle';
+        dot.style.left = `${x}px`;
+        dot.style.top = `${y}px`;
+        dot.style.setProperty('--tx', `${(Math.random() - 0.5) * 18}px`);
+        dot.style.setProperty('--ty', `${-5 - Math.random() * 12}px`);
+        sparklesLayer.appendChild(dot);
+        setTimeout(() => dot.remove(), 560);
+      }
+
+      // Calculate percentage of transparent pixels to auto-complete reveal
+      function checkScratchProgress() {
+        if (isRevealed) return;
+        try {
+          const imgData = progressCtx.getImageData(0, 0, progressCanvas.width, progressCanvas.height);
+          const pixels = imgData.data;
+          let transparentCount = 0;
+          let sampledCount = 0;
+
+          // Sample every 16th pixel (stride of 64 bytes) for fast mobile performance
+          for (let i = 3; i < pixels.length; i += 64) {
+            sampledCount++;
+            if (pixels[i] < 128) {
+              transparentCount++;
+            }
+          }
+
+          const ratio = sampledCount > 0 ? transparentCount / sampledCount : 0;
+          if (ratio >= 0.90) {
+            completeReveal();
+          }
+        } catch (err) {
+          // Fallback if getImageData fails
+        }
+      }
+
+      function completeReveal() {
+        if (isRevealed) return;
+        isRevealed = true;
+        canvas.style.opacity = '0';
+        canvas.style.pointerEvents = 'none';
+        playRevealChime();
+        triggerSaveTheDateCelebration(container);
+
+        // Trigger soft golden glow pulse on the revealed Save-the-Date card
+        container.classList.remove('reveal-card-celebrate');
+        void container.offsetWidth;
+        container.classList.add('reveal-card-celebrate');
+
+        if (statusText) {
+          statusText.innerHTML =
+            '<span class="text-[#6E1D1B] font-semibold">You’re invited — mark your calendar for 25 February 2027</span>';
+        }
+        if (fallbackBtn) {
+          fallbackBtn.textContent = 'Revealed';
+          fallbackBtn.disabled = true;
+          fallbackBtn.classList.add('opacity-50', 'cursor-default');
+        }
+
+        setTimeout(() => {
+          canvas.classList.add('hidden');
+        }, 720);
+      }
+
+      function getLocalCoords(clientX, clientY) {
+        const rect = canvas.getBoundingClientRect();
+        return {
+          x: clientX - rect.left,
+          y: clientY - rect.top
+        };
+      }
+
+      function scratchTo(x, y) {
+        if (isRevealed) return;
+        ctx.globalCompositeOperation = 'destination-out';
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.lineWidth = 44; // Generous finger-sized brush radius
+
+        progressCtx.globalCompositeOperation = 'destination-out';
+        progressCtx.lineCap = 'round';
+        progressCtx.lineJoin = 'round';
+        progressCtx.lineWidth = 44;
+
+        ctx.beginPath();
+        progressCtx.beginPath();
+        if (lastPoint) {
+          ctx.moveTo(lastPoint.x, lastPoint.y);
+          ctx.lineTo(x, y);
+          progressCtx.moveTo(lastPoint.x, lastPoint.y);
+          progressCtx.lineTo(x, y);
+        } else {
+          ctx.arc(x, y, 22, 0, Math.PI * 2);
+          progressCtx.arc(x, y, 22, 0, Math.PI * 2);
+        }
+        ctx.stroke();
+        if (!lastPoint) ctx.fill();
+        progressCtx.stroke();
+        if (!lastPoint) progressCtx.fill();
+
+        lastPoint = { x, y };
+        spawnSparkle(x, y);
+
+        strokeCounter++;
+        if (strokeCounter % 10 === 0) {
+          checkScratchProgress();
+        }
+      }
+
+      // Pointer events (handles touch, stylus, and mouse seamlessly)
+      canvas.addEventListener('pointerdown', (e) => {
+        if (isRevealed) return;
+        isScratching = true;
+        canvas.setPointerCapture(e.pointerId);
+        const pt = getLocalCoords(e.clientX, e.clientY);
+        lastPoint = null;
+        scratchTo(pt.x, pt.y);
+      });
+
+      canvas.addEventListener('pointermove', (e) => {
+        if (!isScratching || isRevealed) return;
+        const pt = getLocalCoords(e.clientX, e.clientY);
+        scratchTo(pt.x, pt.y);
+      });
+
+      const endScratch = (e) => {
+        if (!isScratching) return;
+        isScratching = false;
+        lastPoint = null;
+        if (e && e.pointerId && canvas.hasPointerCapture(e.pointerId)) {
+          canvas.releasePointerCapture(e.pointerId);
+        }
+        checkScratchProgress();
+      };
+
+      canvas.addEventListener('pointerup', endScratch);
+      canvas.addEventListener('pointercancel', endScratch);
+
+      // Accessible Tap-to-Reveal Fallback Button
+      if (fallbackBtn) {
+        fallbackBtn.addEventListener('click', completeReveal);
+      }
+
+      // Initial render and responsive resize redraw (only before revealed)
+      renderFoilTexture();
+      refreshScratchCanvas = () => {
+        if (!isRevealed) renderFoilTexture();
+      };
+
+      let resizeTimer;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+          if (!isRevealed) renderFoilTexture();
+        }, 180);
+      });
+    })();
+
+    // =========================================================================
+    // 4. TOUCH-SWIPEABLE MEMORIES CAROUSEL
+    // =========================================================================
+    (function initMemoriesCarousel() {
+      const track = document.getElementById('carouselTrack');
+      const slidesContainer = document.getElementById('carouselSlides');
+      const dots = Array.from(document.querySelectorAll('.carousel-dot'));
+      const toggle = document.getElementById('carouselToggle');
+      const toggleText = document.getElementById('carouselToggleText');
+      if (!track || !slidesContainer || !slidesContainer.children.length) return;
+
+      const slides = Array.from(slidesContainer.querySelectorAll('.memory-slide'));
+      let currentIndex = 0;
+      let startPoint = null;
+      let autoplayTimer = null;
+      let fadeCleanupTimer = null;
+      let autoplayEnabled = true;
+
+      function updateDots() {
+        dots.forEach((dot, idx) => {
+          if (idx === currentIndex) {
+            dot.classList.remove('bg-hairline', 'w-2.5');
+            dot.classList.add('bg-maroon', 'w-6');
+          } else {
+            dot.classList.remove('bg-maroon', 'w-6');
+            dot.classList.add('bg-hairline', 'w-2.5');
+          }
+        });
+      }
+
+      function updateToggle() {
+        if (!toggle || !toggleText) return;
+        toggle.setAttribute('aria-label', autoplayEnabled ? 'Pause slideshow' : 'Play slideshow');
+        toggle.setAttribute('aria-pressed', String(autoplayEnabled));
+        toggleText.textContent = autoplayEnabled ? 'Pause' : 'Play';
+      }
+
+      function showSlide(nextIndex) {
+        const normalizedIndex = (nextIndex + slides.length) % slides.length;
+        if (normalizedIndex === currentIndex) return;
+        const outgoing = slides[currentIndex];
+        const incoming = slides[normalizedIndex];
+        if (fadeCleanupTimer) clearTimeout(fadeCleanupTimer);
+        slides.forEach((slide) => slide.classList.remove('is-exiting'));
+        outgoing.classList.remove('is-active');
+        outgoing.classList.add('is-exiting');
+        outgoing.setAttribute('aria-hidden', 'true');
+        incoming.classList.add('is-active');
+        incoming.setAttribute('aria-hidden', 'false');
+        currentIndex = normalizedIndex;
+
+        updateDots();
+        fadeCleanupTimer = setTimeout(() => outgoing.classList.remove('is-exiting'), 760);
+      }
+
+      dots.forEach((dot) => {
+        dot.addEventListener('click', () => {
+          const target = parseInt(dot.getAttribute('data-slide'), 10);
+          if (!Number.isNaN(target)) showSlide(target);
+          refreshAutoplay();
+        });
+      });
+
+      track.addEventListener('pointerdown', (e) => {
+        startPoint = { x: e.clientX, y: e.clientY };
+      });
+
+      track.addEventListener('pointerup', (e) => {
+        if (!startPoint) return;
+        const deltaX = e.clientX - startPoint.x;
+        const deltaY = e.clientY - startPoint.y;
+        startPoint = null;
+        if (Math.abs(deltaX) > 35 && Math.abs(deltaX) > Math.abs(deltaY)) {
+          showSlide(currentIndex + (deltaX < 0 ? 1 : -1));
+          refreshAutoplay();
+        }
+      });
+      track.addEventListener('pointercancel', () => { startPoint = null; });
+
+      function refreshAutoplay() {
+        if (autoplayTimer) clearInterval(autoplayTimer);
+        autoplayTimer = null;
+        if (!autoplayEnabled || document.hidden || slides.length < 2) return;
+        autoplayTimer = setInterval(() => showSlide(currentIndex + 1), 4500);
+      }
+
+      toggle?.addEventListener('click', () => {
+        autoplayEnabled = !autoplayEnabled;
+        updateToggle();
+        refreshAutoplay();
+      });
+      document.addEventListener('visibilitychange', refreshAutoplay);
+
+      updateDots();
+      updateToggle();
+      refreshAutoplay();
+    })();
+
+    // =========================================================================
+    // 5. INTERACTIVE RSVP FORM & PARTY SIZE STEPPER
+    // =========================================================================
+    (function initRsvpForm() {
+      const rsvpForm = document.getElementById('rsvpForm');
+      const rsvpConfirmation = document.getElementById('rsvpConfirmation');
+      const rsvpErrorMsg = document.getElementById('rsvpErrorMsg');
+      const partySizeSelect = document.getElementById('partySize');
+      const partyMinusBtn = document.getElementById('partyMinusBtn');
+      const partyPlusBtn = document.getElementById('partyPlusBtn');
+      const editRsvpBtn = document.getElementById('editRsvpBtn');
+      let submitBtn = null;
+      let isSubmitting = false;
+
+      if (partyMinusBtn && partyPlusBtn && partySizeSelect) {
+        partyMinusBtn.addEventListener('click', () => {
+          if (partySizeSelect.selectedIndex > 0) {
+            partySizeSelect.selectedIndex -= 1;
+          }
+        });
+        partyPlusBtn.addEventListener('click', () => {
+          if (partySizeSelect.selectedIndex < partySizeSelect.options.length - 1) {
+            partySizeSelect.selectedIndex += 1;
+          }
+        });
+      }
+
+      if (rsvpForm) {
+        submitBtn = rsvpForm.querySelector('button[type="submit"]');
+        rsvpForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const guestName = document.getElementById('guestName').value.trim();
+
+          if (!guestName || isSubmitting) {
+            rsvpErrorMsg.classList.remove('hidden');
+            return;
+          }
+          rsvpErrorMsg.classList.add('hidden');
+
+          const attendance = rsvpForm.querySelector('input[name="attendance"]:checked')?.value || 'APPROVE ACCEPT';
+          const partySize = partySizeSelect.options[partySizeSelect.selectedIndex].text;
+          const partySizeValue = partySizeSelect.value;
+          const selectedEvents = Array.from(rsvpForm.querySelectorAll('input[name="events"]:checked')).map((cb) => cb.value);
+
+          isSubmitting = true;
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending RSVP…';
+          }
+
+          const requestId = window.crypto?.randomUUID?.() || `rsvp-${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
+          const payload = new URLSearchParams();
+          payload.set('requestId', requestId);
+          payload.set('website', rsvpForm.elements.website.value);
+          payload.set('guestName', guestName);
+          payload.set('attendance', attendance);
+          payload.set('partySize', partySizeValue);
+          payload.set('partySizeLabel', partySize);
+          payload.set('events', selectedEvents.join(', '));
+
+          try {
+            await fetch('https://script.google.com/macros/s/AKfycbyez30f5RW8MDPOyyWhqKRtlKvqBO03tgi9e1ZKMJpRcOAnj3Lr5N-T_i4pIdzU8ztgLw/exec', {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+              body: payload.toString()
+            });
+          } catch (error) {
+            rsvpErrorMsg.textContent = 'We could not send your RSVP. Please check your connection and try again.';
+            rsvpErrorMsg.classList.remove('hidden');
+            isSubmitting = false;
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = 'Send RSVP';
+            }
+            return;
+          }
+
+          document.getElementById('confirmGuestName').textContent = guestName;
+          const summaryEl = document.getElementById('confirmSummaryText');
+
+          if (attendance === 'APPROVE ACCEPT') {
+            const eventsList = selectedEvents.length ? selectedEvents.join(', ') : 'our wedding celebrations';
+            summaryEl.textContent = `We are delighted to confirm your presence (${partySize}) for ${eventsList}.`;
+          } else {
+            summaryEl.textContent = `Thank you for letting us know. You will be dearly missed at our celebrations.`;
+          }
+
+          rsvpForm.classList.add('hidden');
+          rsvpConfirmation.classList.remove('hidden');
+          isSubmitting = false;
+          triggerChimeNote(659.25, 1.6, 0.05);
+        });
+      }
+
+      if (editRsvpBtn) {
+        editRsvpBtn.addEventListener('click', () => {
+          rsvpConfirmation.classList.add('hidden');
+          rsvpForm.classList.remove('hidden');
+          isSubmitting = false;
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Send RSVP';
+          }
+        });
+      }
+    })();
+
+    // =========================================================================
+    // 6. INTERACTIVE EVENT CARD BOTTOM SHEET & ACTIONS
+    // =========================================================================
+    (function initEventCardActions() {
+      const modal = document.getElementById('eventActionModal');
+      const experienceModal = document.getElementById('eventExperienceModal');
+      const closeExperienceBtn = document.getElementById('closeExperienceBtn');
+      const experienceTitle = document.getElementById('experienceTitle');
+      const experienceEyebrow = document.getElementById('experienceEyebrow');
+      const interactionPanels = {
+        'chennai-reception': document.getElementById('mixerInteraction'),
+        'chennai-wedding': document.getElementById('weddingInstrumentInteraction'),
+        'hyderabad-reception': document.getElementById('wineCheersInteraction')
+      };
+      const posterReveal = document.getElementById('eventPosterReveal');
+      const experiencePoster = document.getElementById('experiencePoster');
+      const revealedPosterButton = document.getElementById('revealedPosterButton');
+      const revealCelebration = document.getElementById('revealCelebration');
+      const mixerPlatter = document.getElementById('mixerPlatter');
+      const mixerArtworkPlatter = document.getElementById('mixerArtworkPlatter');
+      const mixerProgress = document.getElementById('mixerProgress');
+      const mixerStatus = document.getElementById('mixerStatus');
+      const nadaswaramButton = document.getElementById('nadaswaramButton');
+      const weddingTapStatus = document.getElementById('weddingTapStatus');
+      const wineCheersButton = document.getElementById('wineCheersButton');
+      const closeBtn = document.getElementById('closeEventModalBtn');
+      const addCalBtn = document.getElementById('modalAddCalendarBtn');
+      const directionsLink = document.getElementById('modalDirectionsLink');
+      const quickRsvpBtn = document.getElementById('modalQuickRsvpBtn');
+      const shareBtn = document.getElementById('modalShareEventBtn');
+      const shareLabel = document.getElementById('modalShareLabel');
+
+      if (!modal) return;
+
+      const modalSheet = modal.querySelector('.event-modal-sheet');
+      const staggerItems = [
+        document.getElementById('modalEventSubtitle'),
+        document.getElementById('modalEventTitle'),
+        document.getElementById('modalEventDate'),
+        ...modal.querySelectorAll('.space-y-3 > div'),
+        ...modal.querySelectorAll('.mt-6.grid > *')
+      ].filter(Boolean);
+      staggerItems.forEach((item, index) => {
+        item.classList.add('event-modal-stagger');
+        item.style.setProperty('--stagger-delay', `${index * 50}ms`);
+      });
+
+      const motionClassByEvent = {
+        'chennai-reception': 'event-reception1',
+        'chennai-wedding': 'event-wedding',
+        'hyderabad-reception': 'event-reception2'
+      };
+      const allMotionClasses = Object.values(motionClassByEvent);
+      let closeTimer = null;
+      let previousBodyOverflow = '';
+      let previouslyFocusedCard = null;
+      let swipeStart = null;
+      let posterExpansionTimer = null;
+      let experienceCloseTimer = null;
+      let activeExperienceEventId = null;
+      let experiencePreviousBodyOverflow = '';
+      let mixerPointer = null;
+      let mixerRotation = 0;
+      let weddingTapCount = 0;
+      let isPosterRevealing = false;
+      let celebrationCleanupTimer = null;
+
+      function expandPosterIntoBackdrop(sourceCard) {
+        const sourceImage = sourceCard?.querySelector('img');
+        if (!sourceImage || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+        if (posterExpansionTimer) clearTimeout(posterExpansionTimer);
+        document.querySelectorAll('.event-shared-poster').forEach((poster) => poster.remove());
+
+        const rect = sourceImage.getBoundingClientRect();
+        const aspect = sourceImage.naturalWidth && sourceImage.naturalHeight
+          ? sourceImage.naturalWidth / sourceImage.naturalHeight
+          : rect.width / rect.height;
+        const targetWidth = Math.min(window.innerWidth * 0.84, 420, (window.innerHeight - 72) * aspect);
+        const targetHeight = targetWidth / aspect;
+        const poster = sourceImage.cloneNode();
+        poster.removeAttribute('class');
+        poster.setAttribute('aria-hidden', 'true');
+        poster.alt = '';
+        poster.className = 'event-shared-poster';
+        poster.style.left = `${rect.left}px`;
+        poster.style.top = `${rect.top}px`;
+        poster.style.width = `${rect.width}px`;
+        poster.style.height = `${rect.height}px`;
+        poster.style.setProperty('--expand-x', `${(window.innerWidth - targetWidth) / 2 - rect.left}px`);
+        poster.style.setProperty('--expand-y', `${(window.innerHeight - targetHeight) / 2 - rect.top}px`);
+        poster.style.setProperty('--expand-scale', `${targetWidth / rect.width}`);
+        document.body.appendChild(poster);
+        requestAnimationFrame(() => poster.classList.add('is-expanded'));
+        posterExpansionTimer = setTimeout(() => {
+          poster.remove();
+          posterExpansionTimer = null;
+        }, 380);
+      }
+
+      const eventCatalog = {
+        'chennai-reception': {
+          subtitle: 'Evening Celebrations',
+          title: 'Reception — Chennai',
+          dateDisplay: 'Wednesday, 24 February 2027 • 6:00 PM Onwards',
+          location: 'Shanthi Shesha Mahal (S.S. Mahal), Perambur Red Hills High Road, Kolathur, Chennai',
+          attire: 'Festive Evening Wear, Silk Sarees, Bandhgalas & Suits',
+          highlights: 'Welcome drinks, live music, couple meet-and-greet, and gala dinner.',
+          mapsUrl: 'https://maps.app.goo.gl/V6MoiTXDkHdVbwuD8',
+          rsvpCheckboxValue: 'Chennai Reception – 24 Feb 2027',
+          icsStart: '20270224T180000',
+          icsEnd: '20270224T220000'
+        },
+        'chennai-wedding': {
+          subtitle: 'South Indian Traditional',
+          title: 'Wedding Ceremony',
+          dateDisplay: 'Thursday, 25 February 2027 • 7:30–9:00 AM Muhurtham',
+          location: 'Shanthi Shesha Mahal (S.S. Mahal), No. 72, Perambur Redhills High Road, Rajan Nagar, Lakshmipuram, Chennai 600 099',
+          attire: 'Traditional Kanjeevaram Silk Sarees, Pattu Pavadai & Silk Veshti',
+          highlights: 'Nadaswaram & Thavil recital, Kashi Yatra, Muhurtham tying of the Thirumangalyam, and traditional banana-leaf feast.',
+          mapsUrl: 'https://maps.app.goo.gl/V6MoiTXDkHdVbwuD8',
+          rsvpCheckboxValue: 'Chennai Wedding – 25 Feb 2027',
+          icsStart: '20270225T073000',
+          icsEnd: '20270225T090000'
+        },
+        'hyderabad-reception': {
+          subtitle: 'Grand Reception',
+          title: 'Reception — Hyderabad',
+          dateDisplay: 'Wednesday, 3 March 2027 • 6:30 PM Onwards',
+          location: 'Amaravathi Banquets and Restaurant, Habsiguda, Telangana',
+          attire: 'Royal Festive Couture, Lehengas, Silk Sarees & Sherwanis',
+          highlights: 'Grand couple entry, family blessings, photography, and Hyderabadi celebratory dinner.',
+          mapsUrl: 'https://maps.app.goo.gl/fD7HiTCAQFCHAdpR8',
+          rsvpCheckboxValue: 'Hyderabad Reception – 3 Mar 2027',
+          icsStart: '20270303T183000',
+          icsEnd: '20270303T223000'
+        }
+      };
+
+      let activeEvent = null;
+
+      function revealExperiencePoster() {
+        if (isPosterRevealing) return;
+        isPosterRevealing = true;
+        Object.values(interactionPanels).forEach((panel) => {
+          panel?.classList.remove('is-active');
+          panel?.classList.add('hidden');
+        });
+        posterReveal?.classList.remove('hidden');
+        requestAnimationFrame(() => {
+          posterReveal?.classList.add('is-active');
+          celebratePosterReveal();
+        });
+      }
+
+      function celebratePosterReveal() {
+        if (!revealCelebration || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        if (celebrationCleanupTimer) clearTimeout(celebrationCleanupTimer);
+        revealCelebration.replaceChildren();
+        const posterRect = revealedPosterButton.getBoundingClientRect();
+        const layerRect = revealCelebration.getBoundingClientRect();
+        const originX = posterRect.left + posterRect.width / 2 - layerRect.left;
+        const originY = posterRect.top + Math.min(posterRect.height * 0.28, 150) - layerRect.top;
+        const colors = ['#d4942a', '#ed7180', '#efc768', '#66a88f', '#f8f0db', '#b96f51', '#9976d5'];
+        const shapes = ['', 'is-petal', 'is-strip', 'is-spark'];
+
+        for (let index = 0; index < 32; index += 1) {
+          const particle = document.createElement('span');
+          const shape = shapes[index % shapes.length];
+          const angle = (Math.PI * 2 * index / 32) + (Math.random() - 0.5) * 0.45;
+          const distance = 70 + Math.random() * 150;
+          particle.className = `reveal-celebration-particle ${shape}`.trim();
+          if (shape === 'is-spark') particle.textContent = index % 2 ? '✦' : '✧';
+          particle.style.setProperty('--origin-x', `${originX}px`);
+          particle.style.setProperty('--origin-y', `${originY}px`);
+          particle.style.setProperty('--particle-x', `${Math.cos(angle) * distance}px`);
+          particle.style.setProperty('--particle-y', `${Math.sin(angle) * distance * 0.72 + 35}px`);
+          particle.style.setProperty('--particle-rotation', `${Math.round(Math.random() * 520 - 260)}deg`);
+          particle.style.setProperty('--particle-delay', `${Math.round(Math.random() * 90)}ms`);
+          particle.style.setProperty('--particle-color', colors[Math.floor(Math.random() * colors.length)]);
+          revealCelebration.appendChild(particle);
+        }
+        celebrationCleanupTimer = setTimeout(() => {
+          revealCelebration.replaceChildren();
+          celebrationCleanupTimer = null;
+        }, 1300);
+      }
+
+      function closeExperience(afterClose) {
+        if (!experienceModal || experienceModal.classList.contains('hidden')) return;
+        experienceModal.classList.remove('is-open');
+        experienceModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = experiencePreviousBodyOverflow;
+        if (experienceCloseTimer) clearTimeout(experienceCloseTimer);
+        experienceCloseTimer = setTimeout(() => {
+          experienceModal.classList.add('hidden');
+          experienceCloseTimer = null;
+          if (typeof afterClose === 'function') afterClose();
+        }, window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 330);
+      }
+
+      function openEventExperience(eventId) {
+        const data = eventCatalog[eventId];
+        const sourceCard = document.querySelector(`.event-tap-card[data-event-id="${eventId}"]`);
+        const sourceImage = sourceCard?.querySelector('img');
+        if (!experienceModal || !data || !sourceImage) return;
+        if (experienceCloseTimer) {
+          clearTimeout(experienceCloseTimer);
+          experienceCloseTimer = null;
+        }
+        activeExperienceEventId = eventId;
+        isPosterRevealing = false;
+        if (celebrationCleanupTimer) clearTimeout(celebrationCleanupTimer);
+        revealCelebration?.replaceChildren();
+        experiencePreviousBodyOverflow = document.body.style.overflow;
+        document.body.style.overflow = 'hidden';
+        experienceTitle.textContent = eventId === 'chennai-reception' ? 'Set the celebration in motion' : eventId === 'chennai-wedding' ? 'Welcome the wedding' : 'A toast to the couple';
+        experienceEyebrow.textContent = data.title;
+        experiencePoster.src = sourceImage.currentSrc || sourceImage.src;
+        experiencePoster.alt = `${data.title} invitation poster`;
+        posterReveal.classList.remove('is-active');
+        posterReveal.classList.add('hidden');
+        Object.entries(interactionPanels).forEach(([id, panel]) => {
+          panel?.classList.toggle('hidden', id !== eventId);
+          panel?.classList.remove('is-active');
+        });
+        if (eventId === 'chennai-reception') {
+          interactionPanels[eventId]?.classList.remove('is-complete');
+          mixerRotation = 0;
+          mixerArtworkPlatter.style.transform = 'rotate(0deg)';
+          mixerProgress.style.width = '0%';
+          mixerStatus.textContent = '0° of 180°';
+          mixerPlatter.setAttribute('aria-valuenow', '0');
+        }
+        if (eventId === 'chennai-wedding') {
+          weddingTapCount = 0;
+          weddingTapStatus.textContent = '0 of 3 taps';
+          document.querySelectorAll('.wedding-tap-dot').forEach((dot) => {
+            dot.classList.remove('bg-gold');
+            dot.classList.add('bg-transparent');
+          });
+        }
+        wineCheersButton?.classList.remove('is-cheers');
+        experienceModal.classList.remove('hidden');
+        experienceModal.setAttribute('aria-hidden', 'false');
+        requestAnimationFrame(() => {
+          experienceModal.classList.add('is-open');
+          interactionPanels[eventId]?.classList.add('is-active');
+        });
+        closeExperienceBtn?.focus({ preventScroll: true });
+      }
+
+      function finishMixerGesture() {
+        if (Math.abs(mixerRotation) < 180) return;
+        const mixerPanel = interactionPanels['chennai-reception'];
+        if (mixerPanel?.classList.contains('is-complete')) return;
+        mixerPanel?.classList.add('is-complete');
+        mixerRotation = Math.sign(mixerRotation || 1) * 180;
+        mixerArtworkPlatter.style.transform = `rotate(${mixerRotation}deg)`;
+        mixerProgress.style.width = '100%';
+        mixerStatus.textContent = 'Lovely! The invitation is revealed.';
+        mixerPlatter.setAttribute('aria-valuenow', '180');
+        setTimeout(revealExperiencePoster, window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 760);
+      }
+
+      function pointerAngle(event) {
+        const rect = mixerPlatter.getBoundingClientRect();
+        return Math.atan2(event.clientY - rect.top - rect.height / 2, event.clientX - rect.left - rect.width / 2) * 180 / Math.PI;
+      }
+
+      mixerPlatter?.addEventListener('pointerdown', (event) => {
+        if (activeExperienceEventId !== 'chennai-reception' || Math.abs(mixerRotation) >= 180) return;
+        mixerPointer = { id: event.pointerId, angle: pointerAngle(event) };
+        mixerPlatter.setPointerCapture(event.pointerId);
+        event.preventDefault();
+      });
+      mixerPlatter?.addEventListener('pointermove', (event) => {
+        if (!mixerPointer || mixerPointer.id !== event.pointerId) return;
+        const angle = pointerAngle(event);
+        let delta = angle - mixerPointer.angle;
+        if (delta > 180) delta -= 360;
+        if (delta < -180) delta += 360;
+        mixerRotation += delta;
+        mixerPointer.angle = angle;
+        mixerArtworkPlatter.style.transform = `rotate(${mixerRotation}deg)`;
+        const progress = Math.min(100, Math.round(Math.abs(mixerRotation) / 1.8));
+        mixerProgress.style.width = `${progress}%`;
+        mixerStatus.textContent = `${Math.min(180, Math.round(Math.abs(mixerRotation)))}° of 180°`;
+        mixerPlatter.setAttribute('aria-valuenow', String(Math.min(180, Math.round(Math.abs(mixerRotation)))));
+        finishMixerGesture();
+      });
+      const endMixerPointer = () => { mixerPointer = null; };
+      mixerPlatter?.addEventListener('pointerup', endMixerPointer);
+      mixerPlatter?.addEventListener('pointercancel', endMixerPointer);
+      mixerPlatter?.addEventListener('keydown', (event) => {
+        if (!['ArrowRight', 'ArrowUp', 'ArrowLeft', 'ArrowDown'].includes(event.key) || activeExperienceEventId !== 'chennai-reception') return;
+        event.preventDefault();
+        mixerRotation += ['ArrowRight', 'ArrowUp'].includes(event.key) ? 45 : -45;
+        mixerArtworkPlatter.style.transform = `rotate(${mixerRotation}deg)`;
+        const progress = Math.min(100, Math.round(Math.abs(mixerRotation) / 1.8));
+        mixerProgress.style.width = `${progress}%`;
+        mixerStatus.textContent = `${Math.min(180, Math.round(Math.abs(mixerRotation)))}° of 180°`;
+        mixerPlatter.setAttribute('aria-valuenow', String(Math.min(180, Math.round(Math.abs(mixerRotation)))));
+        finishMixerGesture();
+      });
+
+      nadaswaramButton?.addEventListener('click', () => {
+        if (activeExperienceEventId !== 'chennai-wedding' || weddingTapCount >= 3) return;
+        weddingTapCount += 1;
+        nadaswaramButton.classList.remove('is-tapped');
+        void nadaswaramButton.offsetWidth;
+        nadaswaramButton.classList.add('is-tapped');
+        document.querySelectorAll('.wedding-tap-dot').forEach((dot, index) => {
+          if (index < weddingTapCount) {
+            dot.classList.remove('bg-transparent');
+            dot.classList.add('bg-gold');
+          }
+        });
+        weddingTapStatus.textContent = `${weddingTapCount} of 3 taps`;
+        if (weddingTapCount === 3) {
+          triggerChimeNote(523.25, 1.1, 0.04);
+          setTimeout(revealExperiencePoster, 720);
+        }
+      });
+
+      wineCheersButton?.addEventListener('click', () => {
+        if (activeExperienceEventId !== 'hyderabad-reception') return;
+        wineCheersButton.classList.add('is-cheers');
+        triggerChimeNote(783.99, 0.55, 0.035);
+        setTimeout(revealExperiencePoster, 420);
+      });
+
+      revealedPosterButton?.addEventListener('click', () => {
+        const eventId = activeExperienceEventId;
+        const posterButton = revealedPosterButton;
+        closeExperience(() => openEventModal(eventId, posterButton));
+      });
+
+      closeExperienceBtn?.addEventListener('click', () => closeExperience());
+      experienceModal?.addEventListener('click', (event) => {
+        if (event.target === experienceModal) closeExperience();
+      });
+
+      function openEventModal(eventId, sourceCard) {
+        const data = eventCatalog[eventId];
+        if (!data) return;
+        if (closeTimer) {
+          clearTimeout(closeTimer);
+          closeTimer = null;
+        }
+        activeEvent = data;
+
+        document.getElementById('modalEventSubtitle').textContent = data.subtitle;
+        document.getElementById('modalEventTitle').textContent = data.title;
+        document.getElementById('modalEventDate').textContent = data.dateDisplay;
+        document.getElementById('modalEventLocation').textContent = data.location;
+        document.getElementById('modalEventAttire').textContent = data.attire;
+        document.getElementById('modalEventHighlights').textContent = data.highlights;
+        directionsLink.href = data.mapsUrl;
+        shareLabel.textContent = 'Share Event Card';
+
+        expandPosterIntoBackdrop(sourceCard);
+        previouslyFocusedCard = document.activeElement;
+        previousBodyOverflow = document.body.style.overflow;
+        document.body.style.overflow = 'hidden';
+        modal.classList.remove('hidden', 'is-open', ...allMotionClasses);
+        modal.classList.add('flex', motionClassByEvent[eventId]);
+        modal.setAttribute('aria-hidden', 'false');
+        requestAnimationFrame(() => requestAnimationFrame(() => modal.classList.add('is-open')));
+        if (closeBtn) closeBtn.focus({ preventScroll: true });
+        triggerChimeNote(587.33, 1.2, 0.04);
+      }
+
+      function closeEventModal() {
+        if (modal.classList.contains('hidden')) return;
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = previousBodyOverflow;
+        if (closeTimer) clearTimeout(closeTimer);
+        closeTimer = setTimeout(() => {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex', ...allMotionClasses);
+          if (previouslyFocusedCard && typeof previouslyFocusedCard.focus === 'function') {
+            previouslyFocusedCard.focus({ preventScroll: true });
+          }
+          closeTimer = null;
+        }, 380);
+      }
+
+      if (modalSheet) {
+        modalSheet.addEventListener('pointerdown', (event) => {
+          if (event.pointerType === 'mouse' || modalSheet.scrollTop > 0) return;
+          swipeStart = { x: event.clientX, y: event.clientY };
+        });
+        modalSheet.addEventListener('pointerup', (event) => {
+          if (!swipeStart) return;
+          const deltaY = event.clientY - swipeStart.y;
+          const deltaX = Math.abs(event.clientX - swipeStart.x);
+          swipeStart = null;
+          if (deltaY > 76 && deltaY > deltaX * 1.2) closeEventModal();
+        });
+        modalSheet.addEventListener('pointercancel', () => { swipeStart = null; });
+      }
+
+      document.querySelectorAll('.event-tap-card').forEach((card) => {
+        card.addEventListener('click', () => {
+          openEventExperience(card.getAttribute('data-event-id'));
+        });
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openEventExperience(card.getAttribute('data-event-id'));
+          }
+        });
+      });
+
+      if (closeBtn) closeBtn.addEventListener('click', closeEventModal);
+      document.addEventListener('keydown', (event) => {
+        if (event.key !== 'Escape') return;
+        if (experienceModal && !experienceModal.classList.contains('hidden')) closeExperience();
+        else if (!modal.classList.contains('hidden')) closeEventModal();
+      });
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeEventModal();
+      });
+
+      // Download .ics Calendar Invite
+      if (addCalBtn) {
+        addCalBtn.addEventListener('click', () => {
+          if (!activeEvent) return;
+          const icsContent = [
+            'BEGIN:VCALENDAR',
+            'VERSION:2.0',
+            'PRODID:-//R Divyabharathi & S Ganesan Wedding//EN',
+            'BEGIN:VEVENT',
+            `SUMMARY:R Divyabharathi & S Ganesan — ${activeEvent.title}`,
+            `DTSTART:${activeEvent.icsStart}`,
+            `DTEND:${activeEvent.icsEnd}`,
+            `LOCATION:${activeEvent.location}`,
+            `DESCRIPTION:${activeEvent.highlights} (${activeEvent.attire}) #DIVYABHARATHIWEDSGANESAN`,
+            'END:VEVENT',
+            'END:VCALENDAR'
+          ].join('\r\n');
+
+          const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `Divyabharathi-Ganesan-${activeEvent.title.replace(/[^a-z0-9]/gi, '-')}.ics`;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          URL.revokeObjectURL(url);
+        });
+      }
+
+      // Pre-select event in RSVP form and scroll smoothly
+      if (quickRsvpBtn) {
+        quickRsvpBtn.addEventListener('click', () => {
+          if (!activeEvent) return;
+          const rsvpSection = document.getElementById('rsvpHeading');
+          const checkboxes = document.querySelectorAll('input[name="events"]');
+          checkboxes.forEach((cb) => {
+            if (cb.value === activeEvent.rsvpCheckboxValue) {
+              cb.checked = true;
+            }
+          });
+          closeEventModal();
+          if (rsvpSection) {
+            rsvpSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      }
+
+      // Copy / Share Event Invite Text
+      if (shareBtn) {
+        shareBtn.addEventListener('click', () => {
+          if (!activeEvent) return;
+          const shareText = `You're invited to Divyabharathi & Ganesan's ${activeEvent.title} on ${activeEvent.dateDisplay} in ${activeEvent.location}! #DIVYABHARATHIWEDSGANESAN`;
+          const tempInput = document.createElement('textarea');
+          tempInput.value = shareText;
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          document.execCommand('copy');
+          tempInput.remove();
+          shareLabel.textContent = 'Copied Invite Details!';
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
